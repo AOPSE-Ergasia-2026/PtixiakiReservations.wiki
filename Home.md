@@ -1,1 +1,1 @@
-Welcome to the PtixiakiReservations wiki!
+Welcome to our AOPSE-Project wiki!
