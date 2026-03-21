@@ -1,4 +1,4 @@
-**# Members and Role Assignments**
+** Members and Role Assignments**
 
 1. ΜΙΧΑΛΗΣ ΣΑΛΑΜΠΑΣΗΣ | msa@ihu.gr | Project Owner/Manager
 2. ΤΣΑΜΟΓΛΟΥ ΓΕΩΡΓΙΟΣ  | georgetsam147@gmail.com | Project Manager/Developer
