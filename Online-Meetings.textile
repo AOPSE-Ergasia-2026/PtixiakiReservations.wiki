@@ -5,7 +5,7 @@
 #2  27/3/2026 Meeting Notes
 Συζητήση και ανάλυση των εξής θεμάτων:
 *Events*
-    ##Σύνδεση με destinations
+    ## Σύνδεση με destinations
     ## External link / banner image
 *Login*
    * Margin μεταξύ tabs
