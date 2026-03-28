@@ -3,5 +3,32 @@
 ## Διαχωρισμός ρόλων αναλυτικότερα και αναφορά ενδεικτικών tasks, subtasks & features. 
 
 #2  27/3/2026 Meeting Notes
+Συζητήση και ανάλυση των εξής θεμάτων:
+*Events*
+   * Σύνδεση με destinations
+   * External link / banner image
+*Login*
+   * Margin μεταξύ tabs
+   * 2FA (Two-Factor Authentication)
+   * UX βελτιώσεις
+*Event Details*
+   * Πρόσβαση ημερών
+   * Start time / End time
+*Forgot Password*
+   * Πολύ απλό (text-based flow)
+*Stage*
+   * Sub-layers
+   * VIP κατηγορίες
+*Major Task*
+  * Πίνακας: Event Instances
+   * Event ID
+   * Start Date-Time
+   * End Date-Time
+*Multiple*
+   * Sub-area IDs (υποπεριοχές)
+*Ιστορικό*
+   * Events – προβολή ιστορικού
+*Αρχική (Home)*
+   * Events statistics
 
 
