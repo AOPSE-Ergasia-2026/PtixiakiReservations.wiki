@@ -4,33 +4,12 @@
 
 #2  27/3/2026 Meeting Notes
 
-Συζητήση και ανάλυση των εξής θεμάτων:
+* Το σύστημα θα πρέπει να υποστηρίζει διαχείριση events με σύνδεση σε destinations, δυνατότητα προσθήκης external links και banner images, καθώς και αναλυτικά event details όπως ημέρες και χρονικά διαστήματα (start/end time). Επιπλέον, θα πρέπει να περιλαμβάνει μηχανισμό authentication με έμφαση σε βελτιωμένο UX και υποστήριξη 2FA, μαζί με ένα απλό forgot password flow.
 
-**Events**
-     ## Σύνδεση με destinations
-     ## External link / banner image
-**Login**
-   ## Margin μεταξύ tabs
-   ## 2FA (Two-Factor Authentication)
-   ## UX βελτιώσεις
-**Event Details**
-   ## Πρόσβαση ημερών
-   ## Start time / End time
-**Forgot Password**
-   ## Πολύ απλό (text-based flow)
-**Stage**
-   ## Sub-layers
-   ## VIP κατηγορίες
-**Major Task**
-  ## Πίνακας: Event Instances
-   ##  Event ID
-   ## Start Date-Time
-   ## End Date-Time
-**Multiple**
-   ## Sub-area IDs (υποπεριοχές)
-**Ιστορικό**
-   ## Events – προβολή ιστορικού
-**Αρχική (Home)**
-   ## Events statistics
+* Σε επίπεδο δομής, θα πρέπει να υλοποιηθεί βασικός πίνακας Event Instances με πεδία όπως event ID, start και end date-time. Παράλληλα, το σύστημα θα πρέπει να υποστηρίζει sub-areas και stage management με sub-layers και VIP κατηγορίες, καθώς και δυνατότητα πολλαπλών υποπεριοχών ανά event.
+
+* Τέλος, θα πρέπει να παρέχεται προβολή ιστορικού events και ένα home dashboard με στατιστικά, ώστε να υπάρχει συνολική εικόνα και παρακολούθηση της δραστηριότητας του συστήματος.
+
+
 
 
