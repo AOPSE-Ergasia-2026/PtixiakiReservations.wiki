@@ -6,31 +6,31 @@
 
 Συζητήση και ανάλυση των εξής θεμάτων:
 
-*Events*
+**Events**
      ## Σύνδεση με destinations
      ## External link / banner image
-*Login*
+**Login**
    ## Margin μεταξύ tabs
    ## 2FA (Two-Factor Authentication)
    ## UX βελτιώσεις
-*Event Details*
+**Event Details**
    ## Πρόσβαση ημερών
    ## Start time / End time
-*Forgot Password*
+**Forgot Password**
    ## Πολύ απλό (text-based flow)
-*Stage*
+**Stage**
    ## Sub-layers
    ## VIP κατηγορίες
-*Major Task*
+**Major Task**
   ## Πίνακας: Event Instances
    ##  Event ID
    ## Start Date-Time
    ## End Date-Time
-*Multiple*
+**Multiple**
    ## Sub-area IDs (υποπεριοχές)
-*Ιστορικό*
+**Ιστορικό**
    ## Events – προβολή ιστορικού
-*Αρχική (Home)*
+**Αρχική (Home)**
    ## Events statistics
 
 
