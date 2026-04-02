@@ -14,7 +14,7 @@ https://1drv.ms/w/c/6190e8dc979b9528/IQDDdne_gxNySY4NqZTUfdUNAZBaJfBMywHCZwFtpCA
 
 7)Ρυθμίζουμε το appsettings.json (το ανοίγουμε με VS code) .Πάμε File → Open → Project/Solution PtixiakiReservations.csproj ( αν θυμάμαι καλά) και στο Solution Explorer βρίσκουμε το appsettings.json και κανουμε κλικ για να ανοίξει. 
 
-Αφού έχουμε εκτελέσει τα βήματα ψάχνουμε μέσα στον κώδικα "ConnectionStrings": { 
+8)Αφού έχουμε εκτελέσει τα βήματα ψάχνουμε μέσα στον κώδικα "ConnectionStrings": { 
   "DefaultConnection": "..." 
 } 
 
@@ -24,4 +24,4 @@ https://1drv.ms/w/c/6190e8dc979b9528/IQDDdne_gxNySY4NqZTUfdUNAZBaJfBMywHCZwFtpCA
 
  
 
-8)Η βάση και οι πίνακες δημιουργούνται με mirgations, για να γίνει αυτό πρέπει μέσα στο project να βρούμε το .csproj , στην δικιά μας περίπτωση βρίσκεται μέσα στο PtixiakiReservations οπότε μέσα απο το cmd πηγαίνουμε στο φάκελο του project στον οποίον είναι μέσα .csproj και μετα τρέχουμε την εντολή dotnet ef database update 
+9)Η βάση και οι πίνακες δημιουργούνται με mirgations, για να γίνει αυτό πρέπει μέσα στο project να βρούμε το .csproj , στην δικιά μας περίπτωση βρίσκεται μέσα στο PtixiakiReservations οπότε μέσα απο το cmd πηγαίνουμε στο φάκελο του project στον οποίον είναι μέσα .csproj και μετα τρέχουμε την εντολή dotnet ef database update 
