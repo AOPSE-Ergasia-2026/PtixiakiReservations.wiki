@@ -27,4 +27,4 @@
 9)Η βάση και οι πίνακες δημιουργούνται με mirgations, για να γίνει αυτό πρέπει μέσα στο project να βρούμε το .csproj , στην δικιά μας περίπτωση βρίσκεται μέσα στο PtixiakiReservations οπότε μέσα απο το cmd πηγαίνουμε στο φάκελο του project στον οποίον είναι μέσα .csproj και μετα τρέχουμε την εντολή dotnet ef database update 
 
 
-https://1drv.ms/w/c/6190e8dc979b9528/IQDDdne_gxNySY4NqZTUfdUNAZBaJfBMywHCZwFtpCA5jhc?e=r1a1CO
+Σύνδεσμος Αρχείου==> https://1drv.ms/w/c/6190e8dc979b9528/IQDDdne_gxNySY4NqZTUfdUNAZBaJfBMywHCZwFtpCA5jhc?e=r1a1CO
