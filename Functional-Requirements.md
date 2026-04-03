@@ -25,7 +25,7 @@
 
 Ηλίας: (30/3/2026)
 1) Στην σελίδα του "Forgot your password" προσθήκη κουμπιού "Resend email" που δίνει την δυνατότητα στον χρήστη να του σταλεί και άλλο email σε περίπτωση που δεν σταλεί το αρχικό. | Priority High
-2) Email reminder nofitication για upcoming event που έχει κάνει reservation ο χρήστης (κάποιες μέρες πριν). Priority High 
+2) Email reminder nofitication (as a service) για upcoming event που έχει κάνει reservation ο χρήστης (κάποιες μέρες πριν). | Priority High 
 3) Στην σελίδα "Reservations" στο profile του χρήστη προσθήκη κουμπιού "Rate you experience" όπου θα δίνει δυνατότητα στον χρήστη να κάνει αξιολόγηση το Event εφόσον έχει λήξει και το παρακολούθησε ο χρήστης (από την στιγμή που θα φαίνεται στα reservations του χρήστη θεωρητικά θα το παρακολούθησε).  | Priority Medium 
 4) Στην σελίδα του "Login", μπορεί να προστεθεί ένα κουμπί "Show password" που θα δίνει την δυνατότητα στον χρήστη να δει τι έχει πληκτρολογήσει. | Priority Low
 
