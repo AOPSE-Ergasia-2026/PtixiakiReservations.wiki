@@ -5,5 +5,5 @@
 ### Αdmin Credentials
 * email: admin@admin
 * password: admin123
- #Δουλεύει στην προσωπική εφαρμογή 
+(Δουλεύει στην προσωπική εφαρμογή)
 
