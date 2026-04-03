@@ -8,6 +8,8 @@
 7) Αναβάθμιση του UI για το Reservation των θέσεων, με επιλογή sub areas, καθώς και να υπάρχει η δυνατότητα zoom in/zoom out για κάθε περιοχή, διότι μέχρι στιγμής κάποιες θέσεις δεν φαίνονται ολόκληρες. | Priority High.
 8) Οι Admin να μπορούν να προσθέσουν πόλεις και περισσότερα event types μέσα από το UI, ώστε να μην είναι σταθεροποιημένα dropdown Boxes | Priority High.
 9) Μια κανονική υλοποίηση του event family όπου οι venue managers μπορούν να δημιουργήσουν πολλά διαφορετικά events παρόμοιας κατηγορίας υπό μια parent event ονομασία (πχ tour, science fair, festival) | Priority High.
+10)Προσθήκη ρόλου "Event Manager" για την δημιουργία event και διαφοροποίηση από τον venue manager όπου δημιουργεί venues | Priority Medium.
+11) Εμφάνιση του παρόντος ρόλου κάπου στο μενού της εφαρμογής, κοντά στο όνομα/email του χρήστη. | Priority High.
 
 Γιώργος: (26/3/2026)
 1) Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.
