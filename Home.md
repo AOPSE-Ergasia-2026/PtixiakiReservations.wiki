@@ -67,6 +67,7 @@ Merge code into main
 Wait for CI/CD pipeline to complete
 Verify new version is deployed via Docker
 Test basic functionality
+
 🔹 Rollback Deployment
 Identify last stable version
 Pull previous Docker image
