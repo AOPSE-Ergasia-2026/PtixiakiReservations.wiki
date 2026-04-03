@@ -1,43 +1,32 @@
-**1. Overview**
+1. Overview
+Provides a high-level summary of the deployment process and its purpose.
 
-Περιγράφει συνοπτικά πώς γίνεται το deployment στο project και ποιος είναι ο στόχος της διαδικασίας.
+2. Deployment Philosophy
+Defines the core principles guiding deployments (e.g., test before release, automation).
 
-**2. Deployment Philosophy**
+3. Environments
+Describes the available environments (e.g., dev, prod) and their roles.
 
-Ορίζει τις βασικές αρχές (π.χ. πρώτα δοκιμή, μετά παραγωγή, αυτοματοποίηση όπου γίνεται).
+4. CI/CD Pipeline
+Outlines the steps from code commit to deployment (build, test, deploy).
 
-**3. Environments**
+5. Branching Strategy
+Explains how branches are used (e.g., feature branches and main for production).
 
-Καθορίζει τα περιβάλλοντα (π.χ. dev, prod) και τον ρόλο του καθενός.
+6. Configuration & Secrets
+Specifies how configuration and sensitive data are managed securely.
 
-**4. CI/CD Pipeline**
+7. Deployment Process
+Describes the exact steps required to perform a deployment.
 
-Περιγράφει τα βήματα από το code commit μέχρι το deployment (build, test, deploy).
+8. Rollback Procedures
+Explains how to revert to a previous stable version if issues occur.
 
-**5. Branching Strategy**
+9. Monitoring & Alerts
+Defines how system health is tracked and how issues are reported.
 
-Εξηγεί πώς χρησιμοποιούνται τα branches (π.χ. feature branches και main για production).
+10. Roles & Responsibilities
+Clarifies who is responsible for each part of the deployment process.
 
-**6. Configuration & Secrets**
-
-Ορίζει πώς διαχειριζόμαστε ρυθμίσεις και ευαίσθητα δεδομένα χωρίς να τα βάζουμε στον κώδικα.
-
-**7. Deployment Process**
-
-Περιγράφει πώς γίνεται πρακτικά το deployment και ποια βήματα πρέπει να ακολουθηθούν.
-
-**8. Rollback Procedures**
-
-Εξηγεί πώς επιστρέφουμε σε προηγούμενη έκδοση αν κάτι πάει στραβά.
-
-**9. Monitoring & Alerts**
-
-Καθορίζει πώς ελέγχουμε ότι το σύστημα δουλεύει σωστά και πώς ειδοποιούμαστε για προβλήματα.
-
-**10. Roles & Responsibilities**
-
-Ορίζει ποιος κάνει τι στη διαδικασία deployment.
-
-**11. Runbooks (step-by-step procedures)**
-
-Παρέχει συγκεκριμένες οδηγίες βήμα-βήμα για βασικές ενέργειες όπως deploy και rollback.
+11. Runbooks (step-by-step procedures)
+Provides detailed, step-by-step instructions for common operational tasks like deploy and rollback.
