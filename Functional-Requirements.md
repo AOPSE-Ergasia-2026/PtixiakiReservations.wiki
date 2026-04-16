@@ -6,7 +6,7 @@
 5) Αλλαγή στην ρύθμιση της ημερομηνίας ώστε να επιτρέψουμε στους event schedulers να δηλώνουν συγκεκριμένες ημέρες λειτουργίας, αντί για ένα σταθερό χρονικό διάστημα (συζητήθηκε στο μάθημα). | Priority Medium.
 6) Αναβάθμιση του UI για το Reservation των θέσεων, να υπάρχει η δυνατότητα zoom in/zoom out για κάθε περιοχή, διότι μέχρι στιγμής κάποιες θέσεις δεν φαίνονται ολόκληρες. | Priority High. (completed Βαγγέλης)
 7) Οι Admin να μπορούν να προσθέσουν πόλεις και περισσότερα event types μέσα από το UI, ώστε να μην είναι σταθεροποιημένα dropdown Boxes | Priority High. (completed Βαγγέλης)
-8) Μια κανονική υλοποίηση του event family όπου οι venue managers μπορούν να δημιουργήσουν πολλά διαφορετικά events παρόμοιας κατηγορίας υπό μια parent event ονομασία (πχ tour, science fair, festival) | Priority High.
+8) Μια κανονική υλοποίηση του event family όπου οι venue managers μπορούν να δημιουργήσουν πολλά διαφορετικά events παρόμοιας κατηγορίας υπό μια parent event ονομασία (πχ tour, science fair, festival) | Priority High. (completed Βαγγέλης)
 9) Προσθήκη ρόλου "Event Manager" για την δημιουργία event και διαφοροποίηση από τον venue manager όπου δημιουργεί venues | Priority Medium.
 10) Εμφάνιση του παρόντος ρόλου κάπου στο μενού της εφαρμογής, κοντά στο όνομα/email του χρήστη. | Priority High. (completed Βαγγέλης)
 11) Αναβάθμιση του UI για το Reservation των θέσεων, με επιλογή sub areas
