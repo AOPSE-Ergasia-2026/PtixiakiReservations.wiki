@@ -32,7 +32,8 @@
 4) Στην σελίδα "Reservations" στο profile του χρήστη προσθήκη κουμπιού "Rate you experience" όπου θα δίνει δυνατότητα στον χρήστη να κάνει αξιολόγηση το Event εφόσον έχει λήξει και το παρακολούθησε ο χρήστης (έλεγχος της boolean τιμής που δείχνει αν παρακολούθησε ο χρήστης το ev ent ή όχι). | Priority Medium 
 5) Στην σελίδα του "Login", μπορεί να προστεθεί ένα κουμπί "Show password" που θα δίνει την δυνατότητα στον χρήστη να δει τι έχει πληκτρολογήσει. | Priority Low (completed Ηλίας)
 6) Reset password και Reset Parssword Confirmation window page UI (completed)
-7) 2FA Verification UI (reset password)(completed)
+7) 2FA Verification UI (reset password) (completed)
+8) Admin Panel UI (Manage Users,Cities) (completed)
 
 Έλενα: (31/3/2026)
 1. Κάτω από το κάθε event να φαίνεται πόσοι χρήστες ενδιαφέρονται (δηλαδή ποσοι εχουν κλεισει ηδη). Ίσως λειτουργήσει θετικά το να ξέρει ο χρήστης ότι ένα event είναι δημοφιλές | Priority: Low  
