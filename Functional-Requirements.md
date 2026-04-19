@@ -15,7 +15,7 @@
 1) Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.(completed)
 2) Στην επιλογή θέσεων στο STAGE-part δημιουργία πολλών Sub-layers (realistic-Stadium Style). | Priority High.
 3) Στο Home-View προβολή στατιστικών (πχ. Ενεργοί χρήστες, ζωντανες δραστηριότητες κλπ.) κερδίζοντας έτσι την εμπιστοσύνη του χρήστη  προβάλοντας αληθινά stats. | Priority High
-4) Δυνατότητα προβολής Ιστορικού  των Events που έχουν λήξει. Ο χρήστης πρέπει να μπορεί να κάνει browse και σε παλιότερα Events. | Priority High
+4) Δυνατότητα προβολής Ιστορικού  των Events που έχουν λήξει. Ο χρήστης πρέπει να μπορεί να κάνει browse και σε παλιότερα Events. | Priority High (completed)
 5) Εισαγωγή πάνω δεξιά τους διάφορους ρόλους αλλά και ενα hover ίσως με τον current ρολε τou user. | Priority High (completed)
 
 Άρντι:(31/3/2026)
