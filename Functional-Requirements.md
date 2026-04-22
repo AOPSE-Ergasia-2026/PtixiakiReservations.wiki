@@ -10,6 +10,7 @@
 9) Προσθήκη ρόλου "Event Manager" για την δημιουργία event και διαφοροποίηση από τον venue manager όπου δημιουργεί venues | Priority Medium.
 10) Εμφάνιση του παρόντος ρόλου κάπου στο μενού της εφαρμογής, κοντά στο όνομα/email του χρήστη. | Priority High. (completed Βαγγέλης)
 11) Αναβάθμιση του UI για το Reservation των θέσεων, με επιλογή sub areas
+12) Να υπάρχει δυνατότητα αναζήτησης, και όχι μόνο dropdown box.
 
 Γιώργος: (26/3/2026)
 1) Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.(completed giorgos & baggelhs)
