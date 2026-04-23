@@ -1,5 +1,5 @@
 Βαγγέλης: (26/3/2026)
-1) *Στην σελίδα του κάθε event, να υπάρχει ένας external σύνδεσμος ή μια εικόνα banner για το event | Priority: Medium. (completed Βαγγέλης)*
+1) **Στην σελίδα του κάθε event, να υπάρχει ένας external σύνδεσμος ή μια εικόνα banner για το event | Priority: Medium. (completed Βαγγέλης)**
 2) Στο παράθυρο Login, να αφαιρέσουμε το "Resend email confirmation" link και να βάλουμε ξεχωριστό 2FA παράθυρο μετά από την απλή σύνδεση. | Priority: Medium. (completed Βαγγέλης)
 3) Όταν τελειώνουμε την διαδικασία forgot password, να υπάρχει ένας σύνδεσμος που να επιστρέφει τον χρήστη στο παράθυρο Login (ή μια διαδικασία όπου αλλάζεις τον κωδικό με ένα κουμπί για επαναποστολή email) . | Priority Low (completed Βαγγέλης & Ηλίας)
 4) Μετακίνηση του συνδέσμου "Reservations" από το μενού, στο dropdown μενού του λογαριασμού (συζητήθηκε στο μάθημα). | Priority: Medium. (completed Βαγγέλης)
