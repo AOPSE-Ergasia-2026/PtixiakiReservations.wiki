@@ -1,42 +1,42 @@
 Βαγγέλης: (26/3/2026)
-1) **Στην σελίδα του κάθε event, να υπάρχει ένας external σύνδεσμος ή μια εικόνα banner για το event | Priority: Medium. (completed Βαγγέλης)** ✅
-2) **Στο παράθυρο Login, να αφαιρέσουμε το "Resend email confirmation" link και να βάλουμε ξεχωριστό 2FA παράθυρο μετά από την απλή σύνδεση. | Priority: Medium. (completed Βαγγέλης)** ✅
-3) **Όταν τελειώνουμε την διαδικασία forgot password, να υπάρχει ένας σύνδεσμος που να επιστρέφει τον χρήστη στο παράθυρο Login (ή μια διαδικασία όπου αλλάζεις τον κωδικό με ένα κουμπί για επαναποστολή email) . | Priority Low (completed Βαγγέλης & Ηλίας)** ✅
-4) **Μετακίνηση του συνδέσμου "Reservations" από το μενού, στο dropdown μενού του λογαριασμού (συζητήθηκε στο μάθημα). | Priority: Medium. (completed Βαγγέλης)** ✅
+1) ✅ **Στην σελίδα του κάθε event, να υπάρχει ένας external σύνδεσμος ή μια εικόνα banner για το event | Priority: Medium. (completed Βαγγέλης)** ✅
+2) ✅ **Στο παράθυρο Login, να αφαιρέσουμε το "Resend email confirmation" link και να βάλουμε ξεχωριστό 2FA παράθυρο μετά από την απλή σύνδεση. | Priority: Medium. (completed Βαγγέλης)** ✅
+3) ✅ **Όταν τελειώνουμε την διαδικασία forgot password, να υπάρχει ένας σύνδεσμος που να επιστρέφει τον χρήστη στο παράθυρο Login (ή μια διαδικασία όπου αλλάζεις τον κωδικό με ένα κουμπί για επαναποστολή email) . | Priority Low (completed Βαγγέλης & Ηλίας)** ✅
+4) ✅ **Μετακίνηση του συνδέσμου "Reservations" από το μενού, στο dropdown μενού του λογαριασμού (συζητήθηκε στο μάθημα). | Priority: Medium. (completed Βαγγέλης)** ✅
 5) Αλλαγή στην ρύθμιση της ημερομηνίας ώστε να επιτρέψουμε στους event schedulers να δηλώνουν συγκεκριμένες ημέρες λειτουργίας, αντί για ένα σταθερό χρονικό διάστημα (συζητήθηκε στο μάθημα). | Priority Medium.
-6) **Αναβάθμιση του UI για το Reservation των θέσεων, να υπάρχει η δυνατότητα zoom in/zoom out για κάθε περιοχή, διότι μέχρι στιγμής κάποιες θέσεις δεν φαίνονται ολόκληρες. | Priority High. (completed Βαγγέλης)** ✅
-7) **Οι Admin να μπορούν να προσθέσουν πόλεις και περισσότερα event types μέσα από το UI, ώστε να μην είναι σταθεροποιημένα dropdown Boxes | Priority High. (completed Βαγγέλης)** ✅
-8) **Μια κανονική υλοποίηση του event family όπου οι venue managers μπορούν να δημιουργήσουν πολλά διαφορετικά events παρόμοιας κατηγορίας υπό μια parent event ονομασία (πχ tour, science fair, festival) | Priority High. (completed Βαγγέλης)** ✅
+6) ✅ **Αναβάθμιση του UI για το Reservation των θέσεων, να υπάρχει η δυνατότητα zoom in/zoom out για κάθε περιοχή, διότι μέχρι στιγμής κάποιες θέσεις δεν φαίνονται ολόκληρες. | Priority High. (completed Βαγγέλης)** ✅
+7) ✅ **Οι Admin να μπορούν να προσθέσουν πόλεις και περισσότερα event types μέσα από το UI, ώστε να μην είναι σταθεροποιημένα dropdown Boxes | Priority High. (completed Βαγγέλης)** ✅
+8) ✅ **Μια κανονική υλοποίηση του event family όπου οι venue managers μπορούν να δημιουργήσουν πολλά διαφορετικά events παρόμοιας κατηγορίας υπό μια parent event ονομασία (πχ tour, science fair, festival) | Priority High. (completed Βαγγέλης)** ✅
 9) Προσθήκη ρόλου "Event Manager" για την δημιουργία event και διαφοροποίηση από τον venue manager όπου δημιουργεί venues | Priority Medium.
-10) Εμφάνιση του παρόντος ρόλου κάπου στο μενού της εφαρμογής, κοντά στο όνομα/email του χρήστη. | Priority High. (completed Βαγγέλης)
+10) ✅ **Εμφάνιση του παρόντος ρόλου κάπου στο μενού της εφαρμογής, κοντά στο όνομα/email του χρήστη. | Priority High. (completed Βαγγέλης)**
 11) Αναβάθμιση του UI για το Reservation των θέσεων, με επιλογή sub areas
  
 
 Γιώργος: (26/3/2026)
-1) **Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.(completed giorgos & baggelhs)** ✅
+1) ✅ **Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.(completed giorgos & baggelhs)** ✅
 2) Στην επιλογή θέσεων στο STAGE-part δημιουργία πολλών Sub-layers (realistic-Stadium Style). | Priority High.
 3) Στο Home-View προβολή στατιστικών (πχ. Ενεργοί χρήστες, ζωντανες δραστηριότητες κλπ.) κερδίζοντας έτσι την εμπιστοσύνη του χρήστη  προβάλοντας αληθινά stats. | Priority High
-4) **Δυνατότητα προβολής Ιστορικού  των Events που έχουν λήξει. Ο χρήστης πρέπει να μπορεί να κάνει browse και σε παλιότερα Events. | Priority High (completed giorgos)** ✅
-5) **Εισαγωγή πάνω δεξιά τους διάφορους ρόλους αλλά και ενα hover ίσως με τον current ρολε τou user. | Priority High (completed baggelhs)** ✅
-6) **Email-Verification ( Δυνατότητα verify your email for 2FA usage) | (completed giorgos & baggelhs)** ✅
+4) ✅ **Δυνατότητα προβολής Ιστορικού  των Events που έχουν λήξει. Ο χρήστης πρέπει να μπορεί να κάνει browse και σε παλιότερα Events. | Priority High (completed giorgos)** ✅
+5) ✅ **Εισαγωγή πάνω δεξιά τους διάφορους ρόλους αλλά και ενα hover ίσως με τον current ρολε τou user. | Priority High (completed baggelhs)** ✅
+6) ✅ **Email-Verification ( Δυνατότητα verify your email for 2FA usage) | (completed giorgos & baggelhs)** ✅
 
 Άρντι:(31/3/2026)
 1. Στη σελίδα των reservations, για κάθε κράτηση να υπάρχει κουμπί που να παραγει ενα ICS αρχειο με τις λεπτομερεις της κρατησης στο (Google) Calendar. | Priority Medium - High
-2. **Να γίνει το search bar collapsible (δηλαδή να μπορεί να κρύβεται), ώστε η διεπαφή να είναι πιο καθαρή και οργανωμένη και ο χρήστης να μπορεί να βλέπει περισσότερα προτεινόμενα events. | Priority Medium** ✅
-3. **Το dropdown με suggestions συμπλήρωσης στο πεδίο «Τίτλος/Χώρα» έχει fixed θέση, το οποίο επηρεάζει αρνητικά την εμπειρία σε κινητό. Κάτι που πρέπει να φτιάξουμε. | Priority Low** ✅
-4. **Να αφαιρεθεί η δυνατότητα επιλογής ώρας (start time και end time) από τα reservations, καθώς δεν εξυπηρετεί κάποιον ουσιαστικό σκοπό. Η κράτηση αφορά το σύνολο του event, επομένως η επιλογή ώρας ειναι λαθος γιατι μπορεί να μπερδέψει τον χρήστη. | Priority low - medium** ✅
+2. ✅ **Να γίνει το search bar collapsible (δηλαδή να μπορεί να κρύβεται), ώστε η διεπαφή να είναι πιο καθαρή και οργανωμένη και ο χρήστης να μπορεί να βλέπει περισσότερα προτεινόμενα events. | Priority Medium** ✅
+3. ✅ **Το dropdown με suggestions συμπλήρωσης στο πεδίο «Τίτλος/Χώρα» έχει fixed θέση, το οποίο επηρεάζει αρνητικά την εμπειρία σε κινητό. Κάτι που πρέπει να φτιάξουμε. | Priority Low** ✅
+4. ✅ **Να αφαιρεθεί η δυνατότητα επιλογής ώρας (start time και end time) από τα reservations, καθώς δεν εξυπηρετεί κάποιον ουσιαστικό σκοπό. Η κράτηση αφορά το σύνολο του event, επομένως η επιλογή ώρας ειναι λαθος γιατι μπορεί να μπερδέψει τον χρήστη. | Priority low - medium** ✅
 5) Να υπάρχει δυνατότητα αναζήτησης string matching στην επιλογή venue (πχ για την δημιουργία event), και όχι μόνο dropdown box.
 6) Οταν ο χρηστης δεν βαζει εικονα event, να μπαινει by default η εικονα του venue και το timestamp της ημερομινιας πανω της. Η εναλλακτικα η εικονα της κατηγοριας (αφου προσθεθουν εικονες για καθε κατηγορια) που επελεξε.
 
 Ηλίας: (30/3/2026)
-1) **Στην σελίδα του "Forgot your password" προσθήκη κουμπιού "Resend email" που δίνει την δυνατότητα στον χρήστη να του σταλεί και άλλο email σε περίπτωση που δεν σταλεί το αρχικό. | Priority High (completed)** ✅
+1) ✅ **Στην σελίδα του "Forgot your password" προσθήκη κουμπιού "Resend email" που δίνει την δυνατότητα στον χρήστη να του σταλεί και άλλο email σε περίπτωση που δεν σταλεί το αρχικό. | Priority High (completed)** ✅
 2) Email reminder nofitication (as a service) για upcoming event που έχει κάνει reservation ο χρήστης (κάποιες μέρες πριν). | Priority High 
 3) Πρόσθεση πεδίου που θα παίρνει boolean τιμή (true/false) όπου ενημερώνεται από τον χρήστη για το αν παρακολούθησε ή όχι το event.  | Priority Medium
 4) Στην σελίδα "Reservations" στο profile του χρήστη προσθήκη κουμπιού "Rate you experience" όπου θα δίνει δυνατότητα στον χρήστη να κάνει αξιολόγηση το Event εφόσον έχει λήξει και το παρακολούθησε ο χρήστης (έλεγχος της boolean τιμής που δείχνει αν παρακολούθησε ο χρήστης το ev ent ή όχι). | Priority Medium 
-5) **Στην σελίδα του "Login", μπορεί να προστεθεί ένα κουμπί "Show password" που θα δίνει την δυνατότητα στον χρήστη να δει τι έχει πληκτρολογήσει. | Priority Low (completed Ηλίας)** ✅
-6) **Reset password και Reset Parssword Confirmation window page UI (completed Ηλιας)** ✅
-7) **2FA Verification UI (reset password) (completed Ηλιας)** ✅
-8) **Admin Panel UI recreate (Manage Users,Cities) (completed Ηλιας)** ✅
+5) ✅ **Στην σελίδα του "Login", μπορεί να προστεθεί ένα κουμπί "Show password" που θα δίνει την δυνατότητα στον χρήστη να δει τι έχει πληκτρολογήσει. | Priority Low (completed Ηλίας)** ✅
+6) ✅ **Reset password και Reset Parssword Confirmation window page UI (completed Ηλιας)** ✅
+7) ✅ **2FA Verification UI (reset password) (completed Ηλιας)** ✅
+8) ✅ **Admin Panel UI recreate (Manage Users,Cities) (completed Ηλιας)** ✅
 
 Έλενα: (31/3/2026)
 1. Κάτω από το κάθε event να φαίνεται πόσοι χρήστες ενδιαφέρονται (δηλαδή ποσοι εχουν κλεισει ηδη). Ίσως λειτουργήσει θετικά το να ξέρει ο χρήστης ότι ένα event είναι δημοφιλές | Priority: Low  
