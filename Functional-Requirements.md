@@ -20,6 +20,7 @@
 5) ✅ **Εισαγωγή πάνω δεξιά τους διάφορους ρόλους αλλά και ενα hover ίσως με τον current ρολε τou user. | Priority High (completed baggelhs)** ✅
 6) ✅ **Email-Verification ( Δυνατότητα verify your email for 2FA usage) | (completed giorgos & baggelhs)** ✅
 7) ER Diagram Generation  & Update
+8) Δημιουργια  dummy email for smtp client (2FA - email verification)
 
 Άρντι:(31/3/2026)
 1. Στη σελίδα των reservations, για κάθε κράτηση να υπάρχει κουμπί που να παραγει ενα ICS αρχειο με τις λεπτομερεις της κρατησης στο (Google) Calendar. | Priority Medium - High
