@@ -22,7 +22,7 @@
 
  ### 22/4/26 Meeting Notes
 
-Master–Child Events
+_Master–Child Events_
 * Ο Βαγγέλης αναλαμβάνει να προχωρήσει την υλοποίηση.
 * Layouts (αντί για Sub-areas)
 * Ο Άρντι αναλαμβάνει το θέμα των Layouts.
