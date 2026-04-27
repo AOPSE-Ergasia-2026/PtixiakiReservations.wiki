@@ -1,4 +1,6 @@
 
+<img width="1380" height="2515" alt="ERD" src="https://github.com/user-attachments/assets/fd583dd6-814e-4950-9145-a1660c548d60" />
+
 
 ```
 CREATE TABLE IF NOT EXISTS public."Area"
