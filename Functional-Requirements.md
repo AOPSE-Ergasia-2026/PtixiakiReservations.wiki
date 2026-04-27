@@ -14,13 +14,12 @@
 
 Γιώργος: (26/3/2026)
 1) ✅ **Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.(completed giorgos & baggelhs)** ✅
-2) Στην επιλογή θέσεων στο STAGE-part δημιουργία πολλών Sub-layers (realistic-Stadium Style). | Priority High.
-3) Στο Home-View προβολή στατιστικών (πχ. Ενεργοί χρήστες, ζωντανες δραστηριότητες κλπ.) κερδίζοντας έτσι την εμπιστοσύνη του χρήστη  προβάλοντας αληθινά stats. | Priority High
-4) ✅ **Δυνατότητα προβολής Ιστορικού  των Events που έχουν λήξει. Ο χρήστης πρέπει να μπορεί να κάνει browse και σε παλιότερα Events. | Priority High (completed giorgos)** ✅
-5) ✅ **Εισαγωγή πάνω δεξιά τους διάφορους ρόλους αλλά και ενα hover ίσως με τον current ρολε τou user. | Priority High (completed baggelhs)** ✅
-6) ✅ **Email-Verification ( Δυνατότητα verify your email for 2FA usage) | (completed giorgos & baggelhs)** ✅
-7) **ER Diagram Generation  & Update**
-8) ✅ **Δημιουργια  dummy email for smtp client (2FA - email verification) | (completed Γιώργος)**  ✅ 
+2) Στο Home-View προβολή στατιστικών (πχ. Ενεργοί χρήστες, ζωντανες δραστηριότητες κλπ.) κερδίζοντας έτσι την εμπιστοσύνη του χρήστη  προβάλοντας αληθινά stats. | Priority High
+3) ✅ **Δυνατότητα προβολής Ιστορικού  των Events που έχουν λήξει. Ο χρήστης πρέπει να μπορεί να κάνει browse και σε παλιότερα Events. | Priority High (completed giorgos)** ✅
+4) ✅ **Εισαγωγή πάνω δεξιά τους διάφορους ρόλους αλλά και ενα hover ίσως με τον current ρολε τou user. | Priority High (completed baggelhs)** ✅
+5) ✅ **Email-Verification ( Δυνατότητα verify your email for 2FA usage) | (completed giorgos & baggelhs)** ✅
+6) ✅**ER Diagram Generation  & Update** | (completed)✅
+7) ✅ **Δημιουργια  dummy email for smtp client (2FA - email verification) | (completed Γιώργος)**  ✅ 
 
 Άρντι:(31/3/2026)
 1. Στη σελίδα των reservations, για κάθε κράτηση να υπάρχει κουμπί που να παραγει ενα ICS αρχειο με τις λεπτομερεις της κρατησης στο (Google) Calendar. | Priority Medium - High
