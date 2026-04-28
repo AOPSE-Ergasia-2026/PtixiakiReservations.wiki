@@ -31,8 +31,8 @@
 
 Ηλίας: (30/3/2026)
 1) ✅ **Στην σελίδα του "Forgot your password" προσθήκη κουμπιού "Resend email" που δίνει την δυνατότητα στον χρήστη να του σταλεί και άλλο email σε περίπτωση που δεν σταλεί το αρχικό. | Priority High (completed)** ✅
-2) ✅ **Email nofitication για την επιβεβαίωση της κράτησης του χρήστη με όλα τα απαραίτητα στοιχεία. | Priority High (completed)**
-3) ✅ **Πρόσθεση πεδίου που θα παίρνει boolean τιμή (true/false) όπου ενημερώνεται από τον χρήστη για το αν παρακολούθησε ή όχι το event.  | Priority Medium (completed Ηλίας) **
+2) ✅ **Email nofitication για την επιβεβαίωση της κράτησης του χρήστη με όλα τα απαραίτητα στοιχεία. | Priority High (completed Ηλίας)**
+3) ✅ **Πρόσθεση πεδίου που θα παίρνει boolean τιμή (true/false) όπου ενημερώνεται από τον χρήστη για το αν παρακολούθησε ή όχι το event.  | Priority Medium (completed Ηλίας)**
 4) ✅ **Στην σελίδα "Reservations" στο profile του χρήστη προσθήκη κουμπιού "Rate you experience" όπου θα δίνει δυνατότητα στον χρήστη να κάνει αξιολόγηση το Event εφόσον έχει λήξει και το παρακολούθησε ο χρήστης (έλεγχος της boolean τιμής που δείχνει αν παρακολούθησε ο χρήστης το ev ent ή όχι). | Priority Medium (completed Ηλίας)**
 5) ✅ **Στην σελίδα του "Login", μπορεί να προστεθεί ένα κουμπί "Show password" που θα δίνει την δυνατότητα στον χρήστη να δει τι έχει πληκτρολογήσει. | Priority Low (completed Ηλίας)**
 6) ✅ **Reset password και Reset Parssword Confirmation window page UI (completed Ηλίας)** ✅
