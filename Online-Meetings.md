@@ -40,6 +40,11 @@ _Master–Child Events_
 * Αφαίρεση από παντού του όρου SUB-AREA και αλλαγή σε LAYOUT.
 * Αλλαγή Reservations σε MyReservations.
 
+### 6/4/26 Meeting Notes 
+* Child Events Creations Ideas (view, delete)
+* Update Database ( νεος πίνακας Event Types)
+* 
+
 
 
 
