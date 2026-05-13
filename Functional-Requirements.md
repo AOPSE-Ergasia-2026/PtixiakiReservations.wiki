@@ -14,6 +14,7 @@
 13) ✅ **Δημιουργια Email Service για την παροχή 2FA κωδικών για τις διάφορες λειτουργίες σύνδεσης, αλλαγής κωδικών και επαλήθευσης email | Priority Medium. (completed Βαγγέλης & Γιώργος)** ✅
 14) ✅ **Αλλαγή του event creation για την υποστήριξη Master & SubEvent όπου τα sub events κανουν inherit στοιχεια απο τα Master events. | Priority High. (completed Βαγγέλης)** ✅
 15) ✅ **Αλλαγη του venue selection σε string matching search για την υποστήριξη πιο πολλών venue και scalability | Priority High.(completed Βαγγέλης)** ✅
+16) Dublicate possibility σε child events. Διπλα απο εικονιδιο διαγραφης.
 
 Γιώργος: (26/3/2026)
 1) ✅ **Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.(completed giorgos & baggelhs)** ✅
