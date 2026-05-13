@@ -42,8 +42,9 @@ _Master–Child Events_
 
 ### 6/4/26 Meeting Notes 
 * Child Events Creations Ideas (view, delete)
-* Update Database ( νεος πίνακας Event Types)
-* 
+* Update Database ( νεος πίνακας Event Types- Venues)
+* Reserving Isuues Sub-Events & Master Events (solved)
+* UX issues (view-create)
 
 
 
