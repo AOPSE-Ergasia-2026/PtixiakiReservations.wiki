@@ -36,7 +36,7 @@
 8) Nα υπαρχει δυνατοτητα δημιουργιας πολλαπλων layouts για καθε venue.
 9) Nα υπαρχει δυνατοτητα δημιουργιας layout με dublicate.(copy-paste)
 10) By default layout panel να ειναι full width.
-11) Να υπαρχει ενα συνολο απο fixed σχηματα πχ. τεταργωνα στρογγυλα (non bookable units).  
+11) Να υπαρχει ενα συνολο απο fixed σχηματα πχ. τεταργωνα στρογγυλα (non bookable units).  Tool box
 
 Ηλίας: (30/3/2026)
 1) ✅ **Στην σελίδα του "Forgot your password" προσθήκη κουμπιού "Resend email" που δίνει την δυνατότητα στον χρήστη να του σταλεί και άλλο email σε περίπτωση που δεν σταλεί το αρχικό. | Priority High (completed)** ✅
