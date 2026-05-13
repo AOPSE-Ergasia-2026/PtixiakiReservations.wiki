@@ -32,12 +32,10 @@
 4. ✅ **Να αφαιρεθεί η δυνατότητα επιλογής ώρας (start time και end time) από τα reservations, καθώς δεν εξυπηρετεί κάποιον ουσιαστικό σκοπό. Η κράτηση αφορά το σύνολο του event, επομένως η επιλογή ώρας ειναι λαθος γιατι μπορεί να μπερδέψει τον χρήστη. | Priority low - medium** ✅
 5) ✅ **Να υπάρχει δυνατότητα αναζήτησης string matching στην επιλογή venue (πχ για την δημιουργία event), και όχι μόνο dropdown box.** ✅
 6) ✅ **Οταν ο χρηστης δεν βαζει εικονα event, να μπαινει by default η εικονα του venue και το timestamp της ημερομινιας πανω της. Η εναλλακτικα η εικονα της κατηγοριας (αφου προσθεθουν εικονες για καθε κατηγορια) που επελεξε.**✅
-7) Οπου υπαρχει η λεξη sub-area γινεται αυστηρα layout.
-8) Nα υπαρχει δυνατοτητα δημιουργιας πολλαπλων layouts για καθε venue.
-9) Nα υπαρχει δυνατοτητα δημιουργιας layout με dublicate.(copy-paste)
-10) By default layout panel να ειναι full width.
-11) Να υπαρχει ενα συνολο απο fixed σχηματα πχ. τετραγωνα στρογγυλα (non bookable units).   Υλοποίηση ιδέας Tool box που βρισκεται α πανω απο το layout panel. (drag&drop)
-12) Να υπαρχει δυνατοτητα πολλαπλων bookable units σε ογκο δηλαδη (πχ.20 bookable units)
+7) Nα υπαρχει δυνατοτητα δημιουργιας πολλαπλων layouts για καθε venue.
+8) Να υπαρχει ενα συνολο απο fixed σχηματα πχ. τετραγωνα στρογγυλα (non bookable units).   Υλοποίηση ιδέας Tool box που βρισκεται α πανω απο το layout panel. (drag&drop)
+9) Να υπαρχει δυνατοτητα μαζικης δημιουργιας πολλαπλων bookable units σε ογκο δηλαδη (πχ.20 bookable units).
+10) Change name to bookable unit .
 
 Ηλίας: (30/3/2026)
 1) ✅ **Στην σελίδα του "Forgot your password" προσθήκη κουμπιού "Resend email" που δίνει την δυνατότητα στον χρήστη να του σταλεί και άλλο email σε περίπτωση που δεν σταλεί το αρχικό. | Priority High (completed)** ✅
@@ -48,6 +46,9 @@
 6) ✅ **Reset password και Reset Parssword Confirmation window page UI (completed Ηλίας)** ✅
 7) ✅ **2FA Verification UI (reset password) (completed Ηλίας)** ✅
 8) ✅ **Admin Panel UI recreate (Manage Users,Cities) (completed Ηλίας)** ✅
+9) Οπου υπαρχει η λεξη sub-area γινεται αυστηρα layout.
+10) Nα υπαρχει δυνατοτητα δημιουργιας layout με dublicate.(copy-paste)
+11) By default layout panel να ειναι full width.
 
 Έλενα: (31/3/2026)
 1. Κάτω από το κάθε event να φαίνεται πόσοι χρήστες ενδιαφέρονται (δηλαδή ποσοι εχουν κλεισει ηδη). Ίσως λειτουργήσει θετικά το να ξέρει ο χρήστης ότι ένα event είναι δημοφιλές | Priority: Low  
