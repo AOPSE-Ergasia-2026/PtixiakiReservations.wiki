@@ -15,6 +15,9 @@
 14) ✅ **Αλλαγή του event creation για την υποστήριξη Master & SubEvent όπου τα sub events κανουν inherit στοιχεια απο τα Master events. | Priority High. (completed Βαγγέλης)** ✅
 15) ✅ **Αλλαγη του venue selection σε string matching search για την υποστήριξη πιο πολλών venue και scalability | Priority High.(completed Βαγγέλης)** ✅
 16) ✅ **Duplicate possibility σε child events. Διπλα απο εικονιδιο διαγραφης | Priority Medium (completed Βαγγέλης)** ✅
+17) ✅ **Εισαγωγη tooltips στην αρχικη σελιδα για την διαφορα master event με sub events | Priority Low (completed Βαγγέλης)** ✅
+18) ✅ **Δημιουργια pagination για τις σελιδες της εφαρμογης | Priority High (completed Βαγγέλης)** ✅
+19) ✅ **Εισαγωγη δυνατοτητας αναζητης με ascending η descending order για τις ημερομινιες | Priority Medium (completed Βαγγέλης)** ✅
 
 Γιώργος: (26/3/2026)
 1) ✅ **Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.(completed giorgos & baggelhs)** ✅
