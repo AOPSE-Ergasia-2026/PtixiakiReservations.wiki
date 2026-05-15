@@ -62,13 +62,13 @@ Maintainer/DevOps: manages deployments and infrastructure
 Team: verifies system functionality after release
 ## 11. Runbooks (Step-by-Step Procedures)
 
-🔹 Deploy to Production
+*  Deploy to Production
 Merge code into main
 Wait for CI/CD pipeline to complete
 Verify new version is deployed via Docker
 Test basic functionality
 
-🔹 Rollback Deployment
+*  Rollback Deployment
 Identify last stable version
 Pull previous Docker image
 Restart container
