@@ -46,6 +46,12 @@ _Master–Child Events_
 * Reserving Isuues Sub-Events & Master Events (solved)
 * UX issues (view-create)
 
+### 13/5/26 Meeting Notes 
+* By Default open SearchBar
+* Event search By Date (most recent)
+* Parametric pagination
+* Filter within the search results
+
 
 
 
