@@ -1,15 +1,15 @@
  ###  20/3/2026 Meeting Notes
 
-*  Ανάλυση στόχου, γνώση συστήματος και συζήτηση για προσθήκες και βελτιώσεις του υπάρχοντος UX.
-* Διαχωρισμός ρόλων αναλυτικότερα και αναφορά ενδεικτικών tasks, subtasks & features. 
+* Targeting analysis, system knowledge, and discussion of additions and improvements to the existing UX.
+* A more detailed breakdown of roles and a list of sample tasks, subtasks, and features. 
 
 ###  27/3/2026 Meeting Notes
 
-* Το σύστημα θα πρέπει να υποστηρίζει διαχείριση events με σύνδεση σε destinations, δυνατότητα προσθήκης external links και banner images, καθώς και αναλυτικά event details όπως ημέρες και χρονικά διαστήματα (start/end time). Επιπλέον, θα πρέπει να περιλαμβάνει μηχανισμό authentication με έμφαση σε βελτιωμένο UX και υποστήριξη 2FA, μαζί με ένα απλό forgot password flow.
+* The system should support event management with links to destinations, the ability to add external links and banner images, as well as detailed event information such as dates and time frames (start/end times). Additionally, it should include an authentication mechanism with a focus on improved UX and 2FA support, along with a simple forgot password flow.
 
-* Σε επίπεδο δομής, θα πρέπει να υλοποιηθεί βασικός πίνακας Event Instances με πεδία όπως event ID, start και end date-time. Παράλληλα, το σύστημα θα πρέπει να υποστηρίζει sub-areas και stage management με sub-layers και VIP κατηγορίες, καθώς και δυνατότητα πολλαπλών υποπεριοχών ανά event.
+* At the structural level, a core Event Instances table must be implemented, containing fields such as event ID, start date and time, and end date and time. Additionally, the system must support sub-areas and stage management with sub-layers and VIP categories, as well as the ability to have multiple sub-areas per event.
 
-* Τέλος, θα πρέπει να παρέχεται προβολή ιστορικού events και ένα home dashboard με στατιστικά, ώστε να υπάρχει συνολική εικόνα και παρακολούθηση της δραστηριότητας του συστήματος.
+* Finally, a history view of events and a home dashboard with statistics should be provided to offer an overview and allow monitoring of system activity.
 
 
  ### 3/4/2026 Meeting Notes
@@ -42,7 +42,7 @@ _Master–Child Events_
 
 ### 6/4/26 Meeting Notes 
 * Child Events Creations Ideas (view, delete)
-* Update Database ( νεος πίνακας Event Types- Venues)
+* Update Database ( New Array Event Types- Venues)
 * Reserving Isuues Sub-Events & Master Events (solved)
 * UX issues (view-create)
 
