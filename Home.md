@@ -87,7 +87,7 @@ Post-deployment health is verified through continuous operational visibility:
 * The Team (Unified): Collectively responsible for verifying the production system's functionality immediately following a new release.
 
 ### 11. Runbooks (Step-by-Step Procedures)
-Runbook A: Deploying to Production
+**Runbook A: Deploying to Production**
 Follow these steps to ship new code to production.
 
 1. Approve and Merge: Complete the peer review on your Pull Request. Merge the approved feature branch into main.
@@ -107,7 +107,7 @@ docker run --rm -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtow
 7.A test event booking can be fetched.
 
 
-Runbook B: Emergency Rollback
+**Runbook B: Emergency Rollback**
 Execute these steps immediately if production breaks following a deployment.
 
 1. Identify Stable Tag: Log into Docker Hub and locate the tag of the previous successful build (e.g., eventsphere:sha-a1b2c3d).
