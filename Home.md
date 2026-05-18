@@ -1,9 +1,9 @@
-EventSphere Deployment Playbook
+# EventSphere Deployment Playbook
 
-1. Overview
+### 1. Overview
 This document outlines the deployment architecture, philosophy, and operational procedures for EventSphere, a web-based event booking platform. The platform is built using a modern stack comprising .NET 8, Docker containerization, and automated CI/CD pipelines. The purpose of this playbook is to ensure repeatable, reliable, and secure releases with minimal downtime.
 
-2. Deployment Philosophy
+### 2. Deployment Philosophy
 To maintain system stability and engineering velocity, the EventSphere platform adheres to the following core tenets:
 
 Test Before Release: No code enters the production pipeline without passing mandatory automated unit and integration tests.
@@ -12,13 +12,13 @@ Automation Over Intuition: Manual intervention in compilation, packaging, and de
 
 Idempotent & Reversible: Every deployment must be constructed in a way that allows it to be safely executed multiple times or rolled back cleanly to a previous state without data corruption.
 
-3. Environments
+### 3. Environments
 EventSphere utilizes two isolated environments to balance rapid development with production stability:
 Environment,Purpose,Target Audience,Trigger Mechanism
 Development (dev),"Feature validation, integration testing, and debugging.",Internal Developers & QA,Automatic on pull request / branch commits.
 Production (prod),Live system handling real user bookings and transactions.,End Users,Automatic upon successful merge to the main branch.
 
-4. CI/CD Pipeline
+### 4. CI/CD Pipeline
 The EventSphere lifecycle is fully automated from the moment code is committed.
 [ Code Commit ] ──> [ Build .NET 8 ] ──> [ Run Tests ] ──> [ Build Docker Image ] ──> [ Push to Docker Hub ] ──> [ Watchtower Deploy ]
 
@@ -33,7 +33,7 @@ Publish: The resulting image is tagged (e.g., eventsphere:latest and eventsphere
 Continuous Deployment: The production server, running Containrrr Watchtower, detects the new image on Docker Hub and updates the running container.
 
 
-5. Branching Strategy
+### 5. Branching Strategy
 We utilize a streamlined feature-branching workflow to guarantee that the main branch remains stable at all times.
 
 feature/* Branches: All development work, bug fixes, and chores must occur on dedicated feature branches isolated from production.
@@ -42,7 +42,7 @@ main Branch: Represents production-ready code. Direct commits to main are strict
 
 Merges: Code can only be merged into main via an approved Pull Request (PR) after passing local reviews and basic automated status checks.
 
-6. Configuration & Secrets
+### 6. Configuration & Secrets
 To adhere to cloud-native security standards, zero secrets, connection strings, or API keys are stored in the source code.
 
 Mechanism: .NET 8 naturally reads configuration from environment variables. Environment variables inject configuration data into the container at runtime.
@@ -52,7 +52,7 @@ Production Secret Management: Production secrets are securely maintained on the 
 Local Development: Developers use the .NET user-secrets tool or local environment variables for isolated testing.
 
 
-7. Deployment Process
+### 7. Deployment Process
 The production deployment flow requires no manual server logins during a standard release:
 
 A developer opens a Pull Request from feature/* to main.
@@ -65,12 +65,12 @@ On the production host, Watchtower polls Docker Hub at scheduled intervals.
 
 Watchtower detects the updated image, gracefully shuts down the old EventSphere container, and boots the new container using the exact same environment configurations.
 
-8. Rollback Procedures
+### 8. Rollback Procedures
 If a newly deployed version introduces critical bugs or regressions, the system must be reverted to the last known stable state.
 
 Because Watchtower automatically pulls the latest tag, a rollback is executed by manually pulling and retagging the previous stable image version from Docker Hub, or by reverting the offending commit on GitHub to re-trigger the pipeline. This ensures that the application layer can be safely restored to operational status within minutes.
 
-9. Monitoring & Alerts
+### 9. Monitoring & Alerts
 Post-deployment health is verified through continuous operational visibility:
 
 Container Health Checks: Built-in Docker health checks verify that the .NET 8 Web API is responding with HTTP 200 OK on its health endpoints.
@@ -79,14 +79,14 @@ Application Logs: Structured logs are written to standard output (stdout) within
 
 Runtime Verification: Following a release, dashboards or logs must be reviewed to ensure error rates have not spiked.
 
-10. Roles & Responsibilities
+### 10. Roles & Responsibilities
 Developers: Responsible for writing clean code, authoring automated tests, validating features locally, and opening PRs.
 
 Maintainer / DevOps: Responsible for maintaining the CI/CD pipeline configuration, managing hosting infrastructure, securing secrets, and monitoring Watchtower health.
 
 The Team (Unified): Collectively responsible for verifying the production system's functionality immediately following a new release.
 
-11. Runbooks (Step-by-Step Procedures)
+### 11. Runbooks (Step-by-Step Procedures)
 Runbook A: Deploying to Production
 Follow these steps to ship new code to production.
 
