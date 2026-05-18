@@ -15,22 +15,22 @@ Idempotent & Reversible: Every deployment must be constructed in a way that allo
 ### 3. Environments
 EventSphere utilizes two isolated environments to balance rapid development with production stability:
 Environment,Purpose,Target Audience,Trigger Mechanism
-Development (dev),"Feature validation, integration testing, and debugging.",Internal Developers & QA,Automatic on pull request / branch commits.
-Production (prod),Live system handling real user bookings and transactions.,End Users,Automatic upon successful merge to the main branch.
+1. Development (dev),"Feature validation, integration testing, and debugging.",Internal Developers & QA,Automatic on pull request / branch commits.
+2. Production (prod),Live system handling real user bookings and transactions.,End Users,Automatic upon successful merge to the main branch.
 
 ### 4. CI/CD Pipeline
 The EventSphere lifecycle is fully automated from the moment code is committed.
 [ Code Commit ] ──> [ Build .NET 8 ] ──> [ Run Tests ] ──> [ Build Docker Image ] ──> [ Push to Docker Hub ] ──> [ Watchtower Deploy ]
 
-Build: The pipeline compiles the .NET 8 source code using the official SDK container.
+1. Build: The pipeline compiles the .NET 8 source code using the official SDK container.
 
-Test: Automated test suites (unit and integration) are executed. If any test fails, the pipeline halts immediately.
+2. Test: Automated test suites (unit and integration) are executed. If any test fails, the pipeline halts immediately.
 
-Package: A production-ready Docker image is built using a multi-stage Dockerfile to minimize image size.
+3. Package: A production-ready Docker image is built using a multi-stage Dockerfile to minimize image size.
 
-Publish: The resulting image is tagged (e.g., eventsphere:latest and eventsphere:<commit-sha>) and pushed to Docker Hub.
+4. Publish: The resulting image is tagged (e.g., eventsphere:latest and eventsphere:<commit-sha>) and pushed to Docker Hub.
 
-Continuous Deployment: The production server, running Containrrr Watchtower, detects the new image on Docker Hub and updates the running container.
+5. Continuous Deployment: The production server, running Containrrr Watchtower, detects the new image on Docker Hub and updates the running container.
 
 
 ### 5. Branching Strategy
