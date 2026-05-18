@@ -1,7 +1,7 @@
 
 Εγκατάσταση εργαλείων με winget
 
-# Προαιρετικό: εγκατάσταση Git, .NET 9 SDK, Node LTS, PostgreSQL
+## Προαιρετικό: εγκατάσταση Git, .NET 9 SDK, Node LTS, PostgreSQL
 winget install --id Git.Git -e --source winget
 winget install --id Microsoft.DotNet.SDK.9 -e --source winget
 winget install --id OpenJS.NodeJS.LTS -e --source winget
@@ -9,20 +9,20 @@ winget install --id PostgreSQL.PostgreSQL -e --source winget
 
 Έλεγχοι για global.json, .sln, TargetFramework και εργαλεία (PowerShell‑φιλικο)
 
-# Υπάρχει global.json;
+## Υπάρχει global.json;
 if (Test-Path .\global.json) { "GLOBAL_JSON_FOUND"; Get-Content .\global.json } else { "NO_GLOBAL_JSON" }
 
-# Υπάρχει solution file;
+## Υπάρχει solution file;
 if (Test-Path .\PtixiakiReservations.sln) { "SOLUTION_FOUND" } else { "NO_SOLUTION_FILE" }
 
-# Διάβασε TargetFramework από το .csproj
+## Διάβασε TargetFramework από το .csproj
 if (Test-Path .\PtixiakiReservations.csproj) {
   Get-Content .\PtixiakiReservations.csproj | Select-String -Pattern "TargetFramework|TargetFrameworks"
 } else {
   "NO_CSPROJ_FOUND"
 }
 
-# Έλεγχος εγκατεστημένων εργαλείων (PowerShell-safe)
+## Έλεγχος εγκατεστημένων εργαλείων (PowerShell-safe)
 if (Get-Command git -ErrorAction SilentlyContinue) { git --version } else { "GIT_NOT_FOUND" }
 dotnet --info
 if (Get-Command node -ErrorAction SilentlyContinue) { node --version } else { "NODE_NOT_FOUND" }
@@ -36,11 +36,11 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser -Force
 Εγκατάσταση/ενημέρωση dotnet-ef και προσθήκη Npgsql provider
 (Τρέξε από τον φάκελο που περιέχει PtixiakiReservations.csproj.)
 
-# dotnet-ef global tool
+## dotnet-ef global tool
 dotnet tool install --global dotnet-ef --ignore-failed-sources
 dotnet tool update --global dotnet-ef --ignore-failed-sources
 
-# Πρόσθεσε Npgsql provider (αν δεν υπάρχει ήδη)
+## Πρόσθεσε Npgsql provider (αν δεν υπάρχει ήδη)
 dotnet add .\PtixiakiReservations.csproj package Npgsql.EntityFrameworkCore.PostgreSQL
 
 
@@ -69,7 +69,7 @@ CREATE DATABASE "ReservationProject";
 
 από powershell μπαινεις μεσα στο Project και τρεχεις 
 
-# Δες τα user-secrets που έχει το project
+## Δες τα user-secrets που έχει το project
 dotnet user-secrets list
 
 αν είναι διαφορετικο από αυτό που ορισατε στο project τοτε 
@@ -77,7 +77,7 @@ dotnet user-secrets list
 dotnet user-secrets init
 dotnet user-secrets set "ConnectionStrings:DefaultConnection" "Host=localhost;Port=5432;Database=ReservationProject;Username=postgres;Password=1234;Include Error Detail=true"
 
-# Έλεγξε ότι αποθηκεύτηκε
+## Έλεγξε ότι αποθηκεύτηκε
 dotnet user-secrets list
 
 
