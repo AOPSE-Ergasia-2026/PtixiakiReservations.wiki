@@ -10,7 +10,8 @@ Deployments follow a simple and reliable approach: code is tested before release
 
 The system uses two main environments:
 
-Development (dev): for testing and validation Production (prod): live system used by end users
+* Development (dev): for testing and validation 
+* Production (prod): live system used by end users
 
 ## 4. CI/CD Pipeline
 
