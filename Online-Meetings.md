@@ -14,31 +14,31 @@
 
  ### 3/4/2026 Meeting Notes
 
-* Συζήτηση για ξεχωριστούς χρήστες για VenueManager και EventManager κάθε Manager θα μπορεί να φτιάχνει μία από τις δύο κατηγορίες τύπου.Προβολή πάνω δεξιά τον τρέχων ρόλο του Χρήστη για να μην υπάρξει σύγχυση.
+* Discussion regarding separate user roles for VenueManager and EventManager: each manager will be able to create one of the two role types. Display the user’s current role in the top-right corner to avoid confusion.
 
-* Για την αποστολή mail αυτοματοποιημένα ως notification την χρήση Cron Service. (Reminder as a service)
+*  To automatically send emails as notifications, use the Cron Service. (Reminder as a service)
 
-* Tέλος συζήτησης για το κομμάτι των Functional Requirements και εις βάθος ανάλυση για την υλοποίηση τους.
+* Conclusion of the discussion on the Functional Requirements section and an in-depth analysis of their implementation.
 
  ### 22/4/26 Meeting Notes
 
 _Master–Child Events_
-* Ο Βαγγέλης αναλαμβάνει να προχωρήσει την υλοποίηση.
-* Layouts (αντί για Sub-areas)
-* Ο Άρντι αναλαμβάνει το θέμα των Layouts.
-* Η έννοια των sub-areas καταργείται πλήρως (δεν χρησιμοποιείται πλέον).
-* Η προηγούμενη λογική κρίθηκε μη βοηθητική και αποπροσανατολιστική.
- * Νέα Προσέγγιση Δομής Χώρων
-   *Κάθε χώρος (space) μπορεί να έχει πολλαπλά Layouts.
- *Τα Layouts:
-   *Συνδέονται άμεσα με τον χώρο.
-   *Εκφράζουν διαφορετικές διατάξεις του ίδιου χώρου.
+* Vaggelis will take charge of moving forward with the implementation.
+* Layouts (instead of Sub-areas)
+* Ardi will handle the Layouts.
+* The concept of sub-areas is completely eliminated (no longer used).
+* The previous approach was deemed unhelpful and confusing.
+ * New Approach to Space Structure
+   *Each space can have multiple Layouts.
+ *Layouts:
+   *Are directly linked to the space.
+   *Express different arrangements of the same space.
 
  ### 22/4/26 Meeting Notes
-* Εισαγωγή στο τελευταίο sprint του project
-* Προσθήκη χιλιάδων εγγράφων και παρατηρήσεις λειτουργικότητας.
-* Αφαίρεση από παντού του όρου SUB-AREA και αλλαγή σε LAYOUT.
-* Αλλαγή Reservations σε MyReservations.
+* Introduction to the project's final sprint
+* Addition of thousands of documents and functionality notes.
+* Removal of the term "SUB-AREA" from all instances and replacement with "LAYOUT".
+* Renaming "Reservations" to "MyReservations".
 
 ### 6/4/26 Meeting Notes 
 * Child Events Creations Ideas (view, delete)
