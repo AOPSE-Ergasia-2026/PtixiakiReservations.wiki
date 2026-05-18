@@ -6,11 +6,11 @@ This document outlines the deployment architecture, philosophy, and operational 
 ### 2. Deployment Philosophy
 To maintain system stability and engineering velocity, the EventSphere platform adheres to the following core tenets:
 
-Test Before Release: No code enters the production pipeline without passing mandatory automated unit and integration tests.
+* Test Before Release: No code enters the production pipeline without passing mandatory automated unit and integration tests.
 
-Automation Over Intuition: Manual intervention in compilation, packaging, and deployment is eliminated to prevent human error.
+* Automation Over Intuition: Manual intervention in compilation, packaging, and deployment is eliminated to prevent human error.
 
-Idempotent & Reversible: Every deployment must be constructed in a way that allows it to be safely executed multiple times or rolled back cleanly to a previous state without data corruption.
+* Idempotent & Reversible: Every deployment must be constructed in a way that allows it to be safely executed multiple times or rolled back cleanly to a previous state without data corruption.
 
 ### 3. Environments
 EventSphere utilizes two isolated environments to balance rapid development with production stability:
@@ -36,34 +36,34 @@ The EventSphere lifecycle is fully automated from the moment code is committed.
 ### 5. Branching Strategy
 We utilize a streamlined feature-branching workflow to guarantee that the main branch remains stable at all times.
 
-feature/* Branches: All development work, bug fixes, and chores must occur on dedicated feature branches isolated from production.
+* feature/* Branches: All development work, bug fixes, and chores must occur on dedicated feature branches isolated from production.
 
-main Branch: Represents production-ready code. Direct commits to main are strictly prohibited.
+* main Branch: Represents production-ready code. Direct commits to main are strictly prohibited.
 
-Merges: Code can only be merged into main via an approved Pull Request (PR) after passing local reviews and basic automated status checks.
+* Merges: Code can only be merged into main via an approved Pull Request (PR) after passing local reviews and basic automated status checks.
 
 ### 6. Configuration & Secrets
 To adhere to cloud-native security standards, zero secrets, connection strings, or API keys are stored in the source code.
 
-Mechanism: .NET 8 naturally reads configuration from environment variables. Environment variables inject configuration data into the container at runtime.
+* Mechanism: .NET 8 naturally reads configuration from environment variables. Environment variables inject configuration data into the container at runtime.
 
-Production Secret Management: Production secrets are securely maintained on the host server (e.g., via a protected .env file or secure environment block managed within the Docker Compose file).
+* Production Secret Management: Production secrets are securely maintained on the host server (e.g., via a protected .env file or secure environment block managed within the Docker Compose file).
 
-Local Development: Developers use the .NET user-secrets tool or local environment variables for isolated testing.
+* Local Development: Developers use the .NET user-secrets tool or local environment variables for isolated testing.
 
 
 ### 7. Deployment Process
 The production deployment flow requires no manual server logins during a standard release:
 
-A developer opens a Pull Request from feature/* to main.
+1. A developer opens a Pull Request from feature/* to main.
 
-Upon approval and successful merge, the CI/CD automation runner initiates.
+2. Upon approval and successful merge, the CI/CD automation runner initiates.
 
-The runner builds the .NET application, validates tests, and pushes the new image to Docker Hub.
+3. The runner builds the .NET application, validates tests, and pushes the new image to Docker Hub.
 
-On the production host, Watchtower polls Docker Hub at scheduled intervals.
+4. On the production host, Watchtower polls Docker Hub at scheduled intervals.
 
-Watchtower detects the updated image, gracefully shuts down the old EventSphere container, and boots the new container using the exact same environment configurations.
+5. Watchtower detects the updated image, gracefully shuts down the old EventSphere container, and boots the new container using the exact same environment configurations.
 
 ### 8. Rollback Procedures
 If a newly deployed version introduces critical bugs or regressions, the system must be reverted to the last known stable state.
@@ -73,48 +73,48 @@ Because Watchtower automatically pulls the latest tag, a rollback is executed by
 ### 9. Monitoring & Alerts
 Post-deployment health is verified through continuous operational visibility:
 
-Container Health Checks: Built-in Docker health checks verify that the .NET 8 Web API is responding with HTTP 200 OK on its health endpoints.
+* Container Health Checks: Built-in Docker health checks verify that the .NET 8 Web API is responding with HTTP 200 OK on its health endpoints.
 
-Application Logs: Structured logs are written to standard output (stdout) within the container and collected by the host system for analysis.
+* Application Logs: Structured logs are written to standard output (stdout) within the container and collected by the host system for analysis.
 
-Runtime Verification: Following a release, dashboards or logs must be reviewed to ensure error rates have not spiked.
+* Runtime Verification: Following a release, dashboards or logs must be reviewed to ensure error rates have not spiked.
 
 ### 10. Roles & Responsibilities
-Developers: Responsible for writing clean code, authoring automated tests, validating features locally, and opening PRs.
+* Developers: Responsible for writing clean code, authoring automated tests, validating features locally, and opening PRs.
 
-Maintainer / DevOps: Responsible for maintaining the CI/CD pipeline configuration, managing hosting infrastructure, securing secrets, and monitoring Watchtower health.
+* Maintainer / DevOps: Responsible for maintaining the CI/CD pipeline configuration, managing hosting infrastructure, securing secrets, and monitoring Watchtower health.
 
-The Team (Unified): Collectively responsible for verifying the production system's functionality immediately following a new release.
+* The Team (Unified): Collectively responsible for verifying the production system's functionality immediately following a new release.
 
 ### 11. Runbooks (Step-by-Step Procedures)
 Runbook A: Deploying to Production
 Follow these steps to ship new code to production.
 
-Approve and Merge: Complete the peer review on your Pull Request. Merge the approved feature branch into main.
+1. Approve and Merge: Complete the peer review on your Pull Request. Merge the approved feature branch into main.
 
-Monitor Pipeline: Open your CI/CD dashboard (e.g., GitHub Actions) and verify that the Build, Test, and Push jobs finish with a green/success status.
+2. Monitor Pipeline: Open your CI/CD dashboard (e.g., GitHub Actions) and verify that the Build, Test, and Push jobs finish with a green/success status.
 
-Wait for Watchtower: Allow Watchtower up to 5 minutes to poll Docker Hub, or manually force an immediate update on the server by running:
+3. Wait for Watchtower: Allow Watchtower up to 5 minutes to poll Docker Hub, or manually force an immediate update on the server by running:
 
 docker run --rm -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --run-once eventsphere-container
 
 4.Smoke Testing: Navigate to the live EventSphere production URL. Verify that:
 
-The landing page loads instantly.
+5.The landing page loads instantly.
 
-Users can log in.
+6.Users can log in.
 
-A test event booking can be fetched.
+7.A test event booking can be fetched.
 
 
 Runbook B: Emergency Rollback
 Execute these steps immediately if production breaks following a deployment.
 
-Identify Stable Tag: Log into Docker Hub and locate the tag of the previous successful build (e.g., eventsphere:sha-a1b2c3d).
+1. Identify Stable Tag: Log into Docker Hub and locate the tag of the previous successful build (e.g., eventsphere:sha-a1b2c3d).
 
-Access Production Host: SSH into the live EventSphere production server.
+2. Access Production Host: SSH into the live EventSphere production server.
 
-Pull and Force Previous Image: Pull the specific, known-good image version down to the host:
+3. Pull and Force Previous Image: Pull the specific, known-good image version down to the host:
 
 Bash
    docker pull your-dockerhub-username/eventsphere:sha-a1b2c3d
