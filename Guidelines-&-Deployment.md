@@ -119,7 +119,7 @@ Execute these steps immediately if production breaks following a deployment.
 Bash
    docker pull your-dockerhub-username/eventsphere:sha-a1b2c3d
 
-4.Update Running Container: Update your local deployment file (e.g., docker-compose.yml) to point explicitly to eventsphere:sha-a1b2c3d instead of latest, then recreate the container:
+ 4.Update Running Container: Update your local deployment file (e.g., docker-compose.yml) to point explicitly to eventsphere:sha-a1b2c3d instead of latest, then recreate the container:
 
 Bash
    docker compose up -d --force-recreate
