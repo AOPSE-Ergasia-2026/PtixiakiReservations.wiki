@@ -39,7 +39,7 @@
 7) Nα υπαρχει δυνατοτητα δημιουργιας πολλαπλων layouts για καθε venue.
 8) Να υπαρχει ενα συνολο απο fixed σχηματα πχ. τετραγωνα στρογγυλα (non bookable units).   Υλοποίηση ιδέας Tool box που βρισκεται α πανω απο το layout panel. (drag&drop)
 9) Να υπαρχει δυνατοτητα μαζικης δημιουργιας πολλαπλων bookable units σε ογκο δηλαδη (πχ.20 bookable units). Να μπορει καποιος να βαζει prefix στην βασικη δημιουργια.
-10) Edit  bookable units names .
+10) ✅ **Edit  bookable units names .** ✅
 
 Ηλίας: (30/3/2026)
 1) ✅ **Στην σελίδα του "Forgot your password" προσθήκη κουμπιού "Resend email" που δίνει την δυνατότητα στον χρήστη να του σταλεί και άλλο email σε περίπτωση που δεν σταλεί το αρχικό. | Priority High (completed)** ✅
