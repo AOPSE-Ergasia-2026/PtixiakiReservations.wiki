@@ -51,7 +51,7 @@
 7) ✅ **2FA Verification UI (reset password) (completed Ηλίας)** ✅
 8) ✅ **Admin Panel UI recreate (Manage Users,Cities) (completed Ηλίας)** ✅
 9) ✅ **Οπου υπαρχει η λεξη sub-area γινεται αυστηρα layout. (completed Ηλίας)** ✅ 
-10) Nα υπαρχει δυνατοτητα δημιουργιας layout με dublicate.(copy-paste)
+10)✅ **Nα υπαρχει δυνατοτητα δημιουργιας layout με dublicate.(copy-paste)** ✅
 11)✅ **By default layout panel να ειναι full width. (completed Ηλίας)** ✅
 
 Έλενα: (31/3/2026)
