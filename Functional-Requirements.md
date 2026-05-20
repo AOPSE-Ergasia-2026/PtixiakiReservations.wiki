@@ -54,6 +54,7 @@
 9) ✅ **Οπου υπαρχει η λεξη sub-area γινεται αυστηρα layout. (completed Ηλίας)** ✅ 
 10)✅ **Nα υπαρχει δυνατοτητα δημιουργιας layout με dublicate.(copy-paste)** ✅
 11)✅ **By default layout panel να ειναι full width. (completed Ηλίας)** ✅
+12) ** Update UI in  edit venue mode  (categories - event type editing) load selected event types**
 
 Έλενα: (31/3/2026)
 1. Κάτω από το κάθε event να φαίνεται πόσοι χρήστες ενδιαφέρονται (δηλαδή ποσοι εχουν κλεισει ηδη). Ίσως λειτουργήσει θετικά το να ξέρει ο χρήστης ότι ένα event είναι δημοφιλές | Priority: Low  
