@@ -24,14 +24,14 @@
 
 Γιώργος: (26/3/2026)
 1) ✅ **Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.(completed giorgos & baggelhs)** ✅
-2) ✅ **Fixed some issues regarding Sub-Area Term (changed to Layout) | Priority High** ✅
+2) ✅ **Fixed some issues regarding Sub-Area Term (changed to Layout when found) | Priority High** ✅
 3) ✅ **Δυνατότητα προβολής Ιστορικού  των Events που έχουν λήξει. Ο χρήστης πρέπει να μπορεί να κάνει browse και σε παλιότερα Events. | Priority High (completed giorgos)** ✅
 4) ✅ **Εισαγωγή πάνω δεξιά τους διάφορους ρόλους αλλά και ενα hover ίσως με τον current ρολε τou user. | Priority High (completed baggelhs)** ✅
 5) ✅ **Email-Verification ( Δυνατότητα verify your email for 2FA usage) | (completed giorgos & baggelhs)** ✅
 6) ✅ **ER Diagram Generation  & Update | (completed)** ✅
 7) ✅ **Δημιουργια  dummy email for smtp client (2FA - email verification) | Priority High (fully functional,completed Γιώργος)**  ✅ 
 8) ✅ **Συνεχής αναβάθμιση του github ώστε να βρισκόμαστε όλοι στο ίδιο σημείο. (completed Γιώργος)** ✅ 
-9) ✅ **Organise a well presented Wiki. | Priority High** ✅
+9) ✅ **Organise a well presented Wiki. | Priority High** (steb by step completed) ✅
 
 Άρντι:(31/3/2026)
 1. ✅ **Στη σελίδα των reservations, για κάθε κράτηση να υπάρχει κουμπί που να παραγει ενα ICS αρχειο με τις λεπτομερεις της κρατησης στο (Google) Calendar. | Priority Medium - High** ✅
