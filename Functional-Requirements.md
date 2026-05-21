@@ -70,9 +70,9 @@ George: (3/26/2026)
 
 
 Xristos: (4/5/2026)
-1. Deploy the application on a VM so that everyone can access it through the project. The main program will run on the VM.| Priority: High
-2. Install the program and ensure it is operational for every project participant.| Priority: High
-3. Create documentation on how the VM was set up and how to install the application locally.| Priority: Medium
-4. Find a way for everyone to be able to edit the program and test it before uploading it to the main VM.| Priority: High
+1. ✅ **Deploy the application on a VM so that everyone can access it through the project. The main program will run on the VM.| Priority: High** ✅
+2. ✅ **Install the program and ensure it is operational for every project participant.| Priority: High** ✅
+3. ✅ **Create documentation on how the VM was set up and how to install the application locally.| Priority: Medium** ✅
+4. ✅ **Find a way for everyone to be able to edit the program and test it before uploading it to the main VM.| Priority: High ** ✅
 5. The application must be Dockerized. It should be deployed quickly for future use on a VM or in Docker. Finally, I will deliver the entire project via GitHub.
 
