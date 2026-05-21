@@ -18,6 +18,9 @@
 17) ✅ **Εισαγωγη tooltips στην αρχικη σελιδα για την διαφορα master event με sub events | Priority Low (completed Βαγγέλης)** ✅
 18) ✅ **Δημιουργια pagination για τις σελιδες της εφαρμογης | Priority High (completed Βαγγέλης)** ✅
 19) ✅ **Εισαγωγη δυνατοτητας αναζητης με ascending η descending order για τις ημερομινιες | Priority Medium (completed Βαγγέλης)** ✅
+20) ✅ **Adding venue and venues social media url in the venue creation as non mandatory fields | Priority Medium (completed Βαγγέλης)** ✅
+21) ✅ **Fixing the multi day mechanism for the sub events creation as well as adding special day name for ech created event with the ability to delete them | Priority High (completed Βαγγέλης)** ✅
+22) ✅ **Fixed bugs regarding the events page where the pagination was conflicting with the event search | Priority High (completed Βαγγέλης)** ✅
 
 Γιώργος: (26/3/2026)
 1) ✅ **Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.(completed giorgos & baggelhs)** ✅
