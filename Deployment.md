@@ -125,5 +125,3 @@ dotnet run --project .\PtixiakiReservations.csproj
 
 Install tools with Winget
 
-Translated with [DeepL.com](https://www.deepl.com/?utm_campaign=product&utm_source=web_translator&utm_medium=web&utm_content=copy_free_translation) (free version)
-
