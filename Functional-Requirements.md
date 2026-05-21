@@ -24,7 +24,7 @@
 
 Γιώργος: (26/3/2026)
 1) ✅ **Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.(completed giorgos & baggelhs)** ✅
-2) Στο Home-View προβολή στατιστικών (πχ. Ενεργοί χρήστες, ζωντανες δραστηριότητες κλπ.) κερδίζοντας έτσι την εμπιστοσύνη του χρήστη  προβάλοντας αληθινά stats. | Priority High
+2) ✅ **Fixed some issues regarding Sub-Area Term (changed to Layout) | Priority High** ✅
 3) ✅ **Δυνατότητα προβολής Ιστορικού  των Events που έχουν λήξει. Ο χρήστης πρέπει να μπορεί να κάνει browse και σε παλιότερα Events. | Priority High (completed giorgos)** ✅
 4) ✅ **Εισαγωγή πάνω δεξιά τους διάφορους ρόλους αλλά και ενα hover ίσως με τον current ρολε τou user. | Priority High (completed baggelhs)** ✅
 5) ✅ **Email-Verification ( Δυνατότητα verify your email for 2FA usage) | (completed giorgos & baggelhs)** ✅
