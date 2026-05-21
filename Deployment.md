@@ -1,55 +1,54 @@
+Installing tools with winget
 
-Εγκατάσταση εργαλείων με winget
-
-## Προαιρετικό: εγκατάσταση Git, .NET 9 SDK, Node LTS, PostgreSQL
+## Optional: Install Git, .NET 9 SDK, Node LTS, PostgreSQL
 winget install --id Git.Git -e --source winget
 winget install --id Microsoft.DotNet.SDK.9 -e --source winget
 winget install --id OpenJS.NodeJS.LTS -e --source winget
 winget install --id PostgreSQL.PostgreSQL -e --source winget
 
-Έλεγχοι για global.json, .sln, TargetFramework και εργαλεία (PowerShell‑φιλικο)
+Checks for global.json, .sln, TargetFramework, and tools (PowerShell-friendly)
 
-## Υπάρχει global.json;
+## Is global.json present?
 if (Test-Path .\global.json) { "GLOBAL_JSON_FOUND"; Get-Content .\global.json } else { "NO_GLOBAL_JSON" }
 
-## Υπάρχει solution file;
+## Is the solution file present?
 if (Test-Path .\PtixiakiReservations.sln) { "SOLUTION_FOUND" } else { "NO_SOLUTION_FILE" }
 
-## Διάβασε TargetFramework από το .csproj
+## Read TargetFramework from the .csproj
 if (Test-Path .\PtixiakiReservations.csproj) {
   Get-Content .\PtixiakiReservations.csproj | Select-String -Pattern "TargetFramework|TargetFrameworks"
 } else {
   "NO_CSPROJ_FOUND"
 }
 
-## Έλεγχος εγκατεστημένων εργαλείων (PowerShell-safe)
+## Check for installed tools (PowerShell-safe)
 if (Get-Command git -ErrorAction SilentlyContinue) { git --version } else { "GIT_NOT_FOUND" }
 dotnet --info
 if (Get-Command node -ErrorAction SilentlyContinue) { node --version } else { "NODE_NOT_FOUND" }
 if (Get-Command npm -ErrorAction SilentlyContinue) { npm --version } else { "NPM_NOT_FOUND" }
 if (Get-Command docker -ErrorAction SilentlyContinue) { docker --version } else { "DOCKER_NOT_FOUND" }
 
-AN TO NPM ΔΕΝ ΤΟΝ ΤΡΕΞΕΙ ΤΟΤΕ ΠΡΕΠΕΙ ΝΑ ΤΡΕΞΟΥΜΕ (Διόρθωση Execution Policy που μπλοκάρει npm.ps1)
+IF NPM DOESN'T RUN, THEN WE NEED TO RUN IT (Fix the Execution Policy blocking npm.ps1)
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser -Force
 
 
-Εγκατάσταση/ενημέρωση dotnet-ef και προσθήκη Npgsql provider
-(Τρέξε από τον φάκελο που περιέχει PtixiakiReservations.csproj.)
+Install/update dotnet-ef and add the Npgsql provider
+(Run from the folder containing PtixiakiReservations.csproj.)
 
 ## dotnet-ef global tool
 dotnet tool install --global dotnet-ef --ignore-failed-sources
 dotnet tool update --global dotnet-ef --ignore-failed-sources
 
-## Πρόσθεσε Npgsql provider (αν δεν υπάρχει ήδη)
+## Add the Npgsql provider (if it doesn't already exist)
 dotnet add .\PtixiakiReservations.csproj package Npgsql.EntityFrameworkCore.PostgreSQL
 
 
-Κατεβάζεις το postgresql την τελευταια έκδοση και ακολουθας τα βηματα
+Download the latest version of PostgreSQL and follow the steps
 
-Αφου κατεβασες ανοίγεις πας εκει που λεει postgres δεξι κλικ και querry tool
+After downloading, open it, go to where it says "postgres," right-click, and select "Query Tool"
 CREATE DATABASE "ReservationProject";
 
-Ενημερωμένο appsettings.json και appsettings.Development.json
+Updated appsettings.json and appsettings.Development.json
 
 "ConnectionStrings": {
     "DefaultConnection": "Host=localhost;Port=5432;Database=ReservationProject;Username=postgres;Password=1234;Include Error Detail=true",
@@ -57,34 +56,34 @@ CREATE DATABASE "ReservationProject";
 }
 
 
-και για το appsettings.Development.json
+and for appsettings.Development.json
 
 "DefaultConnection": "Host=localhost;Port=5432;Database=ReservationProject;Username=postgres;Password=1234;Include Error Detail=true",
 
 
-(τα παραπανω είναι με δικα μου στοιχεια οποτε βαζεται τα δικα σας
+(the above uses my credentials, so replace them with your own
 
 
-Επαλήθευση connection string στο Project
+Verifying the connection string in the Project
 
-από powershell μπαινεις μεσα στο Project και τρεχεις 
+From PowerShell, navigate to the Project and run 
 
-## Δες τα user-secrets που έχει το project
+## View the user-secrets in the project
 dotnet user-secrets list
 
-αν είναι διαφορετικο από αυτό που ορισατε στο project τοτε 
+If it differs from what you set in the project, then 
 
 dotnet user-secrets init
 dotnet user-secrets set "ConnectionStrings:DefaultConnection" "Host=localhost;Port=5432;Database=ReservationProject;Username=postgres;Password=1234;Include Error Detail=true"
 
-## Έλεγξε ότι αποθηκεύτηκε
+## Verify that it was saved
 dotnet user-secrets list
 
 
-Έλεγχος connectivity προς PostgreSQL
-(powershell) Test-NetConnection -ComputerName localhost -Port 5432
+Check connectivity to PostgreSQL
+(PowerShell) Test-NetConnection -ComputerName localhost -Port 5432
 
-Εγκατάσταση provider και EF tools (κανε το ξανα προλιπτικα)
+Install the provider and EF tools (do this again as a precaution)
 dotnet tool install --global dotnet-ef --ignore-failed-sources
 dotnet tool update --global dotnet-ef --ignore-failed-sources
 
@@ -92,20 +91,20 @@ dotnet add .\PtixiakiReservations.csproj package Npgsql.EntityFrameworkCore.Post
 
 
 
-Μετα πας μεσα από το filesystem του θπολογιστη σου μπαινεις μεσα στο Project και βρίσκεις το migration και το κανεις delete
+Then, navigate through your computer’s file system to the Project folder, locate the migration file, and delete it
 
 
-Δημιουργία αρχικής migration
+Create the initial migration
 
-dotnet ef migrations add InitialCreate --project .\PtixiakiReservations.csproj --startup-project .\PtixiakiReservations.csproj
+dotnet ef migrations add InitialCreate --project .\ PtixiakiReservations.csproj --startup-project .\PtixiakiReservations.csproj
 
 
-Εφαρμογή migrations στη βάση
+Apply migrations to the database
 
 dotnet ef database update --project .\PtixiakiReservations.csproj --startup-project .\PtixiakiReservations.csproj
 
 
-Build και εκκίνηση της εφαρμογής
+Build and run the application
 
 dotnet restore .\PtixiakiReservations.csproj
 dotnet build .\PtixiakiReservations.csproj -c Debug
@@ -124,5 +123,7 @@ dotnet run --project .\PtixiakiReservations.csproj
 
 
 
-Εγκατάσταση εργαλείων με winget
+Install tools with Winget
+
+Translated with [DeepL.com](https://www.deepl.com/?utm_campaign=product&utm_source=web_translator&utm_medium=web&utm_content=copy_free_translation) (free version)
 
