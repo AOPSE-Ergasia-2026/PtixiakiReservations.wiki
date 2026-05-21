@@ -53,12 +53,12 @@ _Master–Child Events_
 * Filter within the search results
 
 ### 20/5/26 Meeting Notes 
-*Finishing touches and bug corrections.
-*Url aditions to Venue ( Social Media etc)
-*Layout Question for seat number (Seat map )
-*Elastic Search in every category (Home, events , venues)
-*Emphasize seat number in layouts.
-*Editable dates in Event-Creation.
+* Finishing touches and bug corrections.
+* Url aditions to Venue ( Social Media etc)
+* Layout Question for seat number (Seat map )
+* Elastic Search in every category (Home, events , venues)
+* Emphasize seat number in layouts.
+* Editable dates in Event-Creation.
 
 
 
