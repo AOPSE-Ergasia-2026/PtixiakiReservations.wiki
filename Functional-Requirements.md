@@ -29,8 +29,8 @@
 4) ✅ **Εισαγωγή πάνω δεξιά τους διάφορους ρόλους αλλά και ενα hover ίσως με τον current ρολε τou user. | Priority High (completed baggelhs)** ✅
 5) ✅ **Email-Verification ( Δυνατότητα verify your email for 2FA usage) | (completed giorgos & baggelhs)** ✅
 6) ✅ **ER Diagram Generation  & Update | (completed)** ✅
-7) ✅ **Δημιουργια  dummy email for smtp client (2FA - email verification) | (completed Γιώργος)**  ✅ 
-8) ✅ **Συνεχής αναβάθμιση του github ώστε να βρισκόμαστε όλοι στο ίδιο σημείο.**  (completed Γιώργος)** ✅ 
+7) ✅ **Δημιουργια  dummy email for smtp client (2FA - email verification) | Priority High (fully functional,completed Γιώργος)**  ✅ 
+8) ✅ **Συνεχής αναβάθμιση του github ώστε να βρισκόμαστε όλοι στο ίδιο σημείο. (completed Γιώργος)** ✅ 
 9) ✅ **Organise a well presented Wiki. | Priority High** ✅
 
 Άρντι:(31/3/2026)
