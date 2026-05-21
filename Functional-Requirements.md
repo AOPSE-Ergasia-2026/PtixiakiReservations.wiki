@@ -22,16 +22,17 @@
 21) ✅ **Fixing the multi day mechanism for the sub events creation as well as adding special day name for ech created event with the ability to delete them | Priority High (completed Βαγγέλης)** ✅
 22) ✅ **Fixed bugs regarding the events page where the pagination was conflicting with the event search | Priority High (completed Βαγγέλης)** ✅
 
-Γιώργος: (26/3/2026)
-1) ✅ **Στην σελίδα του login, είτε στην σελίδα του προφίλ την δημιουργία 2FA με την επιλογή του χρήστη. (2FA Button) external link. | Priority Medium.(completed giorgos & baggelhs)** ✅
-2) ✅ **Fixed some issues regarding Sub-Area Term (changed to Layout when found) | Priority High** ✅
-3) ✅ **Δυνατότητα προβολής Ιστορικού  των Events που έχουν λήξει. Ο χρήστης πρέπει να μπορεί να κάνει browse και σε παλιότερα Events. | Priority High (completed giorgos)** ✅
-4) ✅ **Εισαγωγή πάνω δεξιά τους διάφορους ρόλους αλλά και ενα hover ίσως με τον current ρολε τou user. | Priority High (completed baggelhs)** ✅
-5) ✅ **Email-Verification ( Δυνατότητα verify your email for 2FA usage) | (completed giorgos & baggelhs)** ✅
-6) ✅ **ER Diagram Generation  & Update | (completed)** ✅
-7) ✅ **Δημιουργια  dummy email for smtp client (2FA - email verification) | Priority High (fully functional,completed Γιώργος)**  ✅ 
-8) ✅ **Συνεχής αναβάθμιση του github ώστε να βρισκόμαστε όλοι στο ίδιο σημείο. (completed Γιώργος)** ✅ 
-9) ✅ **Organise a well presented Wiki. | Priority High** (steb by step completed) ✅
+George: (3/26/2026)
+1) ✅ **On the login page or the profile page, allow users to set up 2FA at their discretion. (2FA Button) external link. | Priority: Medium. (completed by George & Baggelhs)** ✅
+2) ✅ ** Fixed some issues regarding Sub-Area Term (changed to Layout when found) | Priority High** ✅
+3) ✅ **Ability to view the history of expired events. The user should be able to browse older events as well. | Priority High (completed by George)** ✅
+4) ✅ **Add the various roles in the top-right corner, along with a hover tooltip showing the user’s current role. | Priority High (completed by Baggelhs)** ✅
+5) ✅ **Email Verification (Ability to verify your email for 2FA) | (completed by George & Baggelhs)** ✅
+6) ✅ **ER Diagram Generation & Update | (completed)** ✅
+7) ✅ **Create dummy email for SMTP client (2FA - email verification) | Priority High (fully functional, completed by George)** ✅ 
+8) ✅ **Continuously update GitHub so we’re all on the same page. (completed by George)** ✅ 
+9) ✅ **Organize a well-presented Wiki. | Priority High** (step-by-step completed) ✅
+
 
 Άρντι:(31/3/2026)
 1. ✅ **Στη σελίδα των reservations, για κάθε κράτηση να υπάρχει κουμπί που να παραγει ενα ICS αρχειο με τις λεπτομερεις της κρατησης στο (Google) Calendar. | Priority Medium - High** ✅
@@ -68,8 +69,9 @@
 5. Δυνατότητα προσωρινής αποθήκευσης των events που ενδιαφέρουν τον χρηστη χωρις να γίνεται κρατηση, σαν "καλάθι" στις ηλεκτρονικες αγορες | Priority: High
 
 
-Xrhstos: (5/4/2026)
-1. Να σηκωθεί το η εφαρμογή σε VM για να μπορει ο κάθε ένας πρόσβαση μέσα απο το project . Στο VM θα τρέχει το κυρίως πρόγραμμα.| Priority: High
-2. Να εγκατασταθεί και να είναι λειτουργικό το πρόγραμμα σε κάθε ένα συμμετέχοντα του project.| Priority: High
-3. Να δημιουργηθού documendation και για το πως στηθηκε το VM και για το πως γίνεται εγκατάσταση της εφαρμογής τοπικά.| Priority Medium
-4. Να βρεθεί τρόπος στον οποίο όλοι θα μπορούμε να κάνουμε επεξεργασία του προγράμματος και να τεσταρουμε πρίν ανεβάσουμε στο main που βρίσκεται στο VM.| Priority: High
+Xristos: (4/5/2026)
+1. Deploy the application on a VM so that everyone can access it through the project. The main program will run on the VM.| Priority: High
+2. Install the program and ensure it is operational for every project participant.| Priority: High
+3. Create documentation on how the VM was set up and how to install the application locally.| Priority: Medium
+4. Find a way for everyone to be able to edit the program and test it before uploading it to the main VM.| Priority: High
+
