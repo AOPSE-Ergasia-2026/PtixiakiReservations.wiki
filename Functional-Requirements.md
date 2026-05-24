@@ -21,6 +21,9 @@
 20) ✅ **Adding venue and venues social media url in the venue creation as non mandatory fields | Priority Medium (completed Βαγγέλης)** ✅
 21) ✅ **Fixing the multi day mechanism for the sub events creation as well as adding special day name for ech created event with the ability to delete them | Priority High (completed Βαγγέλης)** ✅
 22) ✅ **Fixed bugs regarding the events page where the pagination was conflicting with the event search | Priority High (completed Βαγγέλης)** ✅
+23) ✅ **Correct implementation of the edit layout page so that it saves all updated variable and returns to the correct page | Priority High (completed Βαγγέλης)** ✅
+24) ✅ **Added the ability to rename sub events in the creation page both atomically and divisibly | Priority High (completed Βαγγέλης)** ✅
+25) ✅ **when creating multiple sub events for different days, added the ability to delete unwanted dates before creation | Priority High (completed Βαγγέλης)** ✅
 
 George: (3/26/2026)
 1) ✅ **On the login page or the profile page, allow users to set up 2FA at their discretion. (2FA Button) external link. | Priority: Medium. (completed by George & Baggelhs)** ✅
