@@ -1,29 +1,30 @@
-Βαγγέλης: (26/3/2026)
-1) ✅ **Στην σελίδα του κάθε event, να υπάρχει ένας external σύνδεσμος ή μια εικόνα banner για το event | Priority: Medium. (completed Βαγγέλης)** ✅
-2) ✅ **Στο παράθυρο Login, να αφαιρέσουμε το "Resend email confirmation" link και να βάλουμε ξεχωριστό 2FA παράθυρο μετά από την απλή σύνδεση. | Priority: Medium. (completed Βαγγέλης & Γιώργος)** ✅
-3) ✅ **Όταν τελειώνουμε την διαδικασία forgot password, να υπάρχει ένας σύνδεσμος που να επιστρέφει τον χρήστη στο παράθυρο Login (ή μια διαδικασία όπου αλλάζεις τον κωδικό με ένα κουμπί για επαναποστολή email) . | Priority Low (completed Βαγγέλης & Ηλίας)** ✅
-4) ✅ **Μετακίνηση του συνδέσμου "Reservations" από το μενού, στο dropdown μενού του λογαριασμού (συζητήθηκε στο μάθημα). | Priority: Medium. (completed Βαγγέλης)** ✅
-5) ✅ **Αλλαγή στην ρύθμιση της ημερομηνίας ώστε να επιτρέψουμε στους event schedulers να δηλώνουν συγκεκριμένες ημέρες λειτουργίας, αντί για ένα σταθερό χρονικό διάστημα με την χρήση των sub-events ώστε μέσω αυτών να γίνεται reserve seats.(συζητήθηκε στο μάθημα).** | Priority Medium.✅
-6) ✅ **Αναβάθμιση του UI για το Reservation των θέσεων, να υπάρχει η δυνατότητα zoom in/zoom out για κάθε περιοχή, διότι μέχρι στιγμής κάποιες θέσεις δεν φαίνονται ολόκληρες. | Priority High. (completed Βαγγέλης)** ✅
-7) ✅ **Οι Admin να μπορούν να προσθέσουν πόλεις και περισσότερα event types μέσα από το UI, ώστε να μην είναι σταθεροποιημένα dropdown Boxes | Priority High. (completed Βαγγέλης)** ✅
-8) ✅ **Μια κανονική υλοποίηση του event family όπου οι venue managers μπορούν να δημιουργήσουν πολλά διαφορετικά events παρόμοιας κατηγορίας υπό μια parent event ονομασία (πχ tour, science fair, festival) | Priority High. (completed Βαγγέλης)** ✅
-9) ✅ **Προσθήκη ρόλου "Event Manager" για την δημιουργία event και διαφοροποίηση από τον venue manager όπου δημιουργεί venues | Priority Medium. completed Βαγγέλης)** ✅
-10) ✅ **Εμφάνιση του παρόντος ρόλου κάπου στο μενού της εφαρμογής, κοντά στο όνομα/email του χρήστη. | Priority High. (completed Βαγγέλης)**
-11) ✅ **Προσθήκη pagenation στην αρχική σελίδα. | Priority High. (completed Βαγγέλης)** ✅
-12) ✅ **Να φτιαχτεί η δυνατότητα αναζήτησης και εμφάνισης event στο event tab, καθώς και κα φτιαχτεί η δημειουργία sub areas και να εμφανίζονται και αυτά σωστά | Priority High. (completed Βαγγέλης)** ✅
-13) ✅ **Δημιουργια Email Service για την παροχή 2FA κωδικών για τις διάφορες λειτουργίες σύνδεσης, αλλαγής κωδικών και επαλήθευσης email | Priority Medium. (completed Βαγγέλης & Γιώργος)** ✅
-14) ✅ **Αλλαγή του event creation για την υποστήριξη Master & SubEvent όπου τα sub events κανουν inherit στοιχεια απο τα Master events. | Priority High. (completed Βαγγέλης)** ✅
-15) ✅ **Αλλαγη του venue selection σε string matching search για την υποστήριξη πιο πολλών venue και scalability | Priority High.(completed Βαγγέλης)** ✅
-16) ✅ **Duplicate possibility σε child events. Διπλα απο εικονιδιο διαγραφης | Priority Medium (completed Βαγγέλης)** ✅
-17) ✅ **Εισαγωγη tooltips στην αρχικη σελιδα για την διαφορα master event με sub events | Priority Low (completed Βαγγέλης)** ✅
-18) ✅ **Δημιουργια pagination για τις σελιδες της εφαρμογης | Priority High (completed Βαγγέλης)** ✅
-19) ✅ **Εισαγωγη δυνατοτητας αναζητης με ascending η descending order για τις ημερομινιες | Priority Medium (completed Βαγγέλης)** ✅
-20) ✅ **Adding venue and venues social media url in the venue creation as non mandatory fields | Priority Medium (completed Βαγγέλης)** ✅
-21) ✅ **Fixing the multi day mechanism for the sub events creation as well as adding special day name for ech created event with the ability to delete them | Priority High (completed Βαγγέλης)** ✅
-22) ✅ **Fixed bugs regarding the events page where the pagination was conflicting with the event search | Priority High (completed Βαγγέλης)** ✅
-23) ✅ **Correct implementation of the edit layout page so that it saves all updated variables and returns to the correct page | Priority High (completed Βαγγέλης)** ✅
-24) ✅ **Added the ability to rename sub events in the creation page both atomically and divisibly | Priority High (completed Βαγγέλης)** ✅
-25) ✅ **when creating multiple sub events for different days, added the ability to delete unwanted dates before creation | Priority High (completed Βαγγέλης)** ✅
+Vangelis: (3/26/2026)
+1) ✅ **On each event page, there should be an external link or a banner image for the event | Priority: Medium. (completed by Vangelis)** ✅
+2) ✅ **In the Login window, remove the "Resend email confirmation" link and add a separate 2FA window after the initial login. | Priority: Medium. (completed by Vangelis & George)** ✅
+3) ✅ **When completing the forgot password process, there should be a link that returns the user to the Login window (or a process where you change the password with a button to resend the email). | Priority: Low (completed by Vangelis & Ilias)** ✅
+4) ✅ **Move the "Reservations" link from the menu to the account dropdown menu (discussed in class). | Priority: Medium. (completed by Vangelis)** ✅
+5) ✅ **Change the date setting to allow event schedulers to specify specific operating days, rather than a fixed time period, using sub-events to reserve seats through them. (Discussed in class).** | Priority: Medium.✅
+6) ✅ **Upgrade the UI for seat reservations to include zoom in/zoom out functionality for each area, as currently some seats are not fully visible. | Priority High. (completed by Vangelis)** ✅
+7) ✅ **Admins should be able to add cities and more event types via the UI, so they aren’t fixed dropdown boxes | Priority High. (completed by Vangelis)** ✅
+8) ✅ **A standard implementation of the event family feature where venue managers can create many different events of a similar category under a parent event name (e.g., tour, science fair, festival) | Priority High. (completed by Vangelis)** ✅
+9) ✅ **Add an "Event Manager" role for creating events, distinct from the venue manager who creates venues | Priority Medium. (completed by Vangelis)** ✅
+10) ✅ **Display this role somewhere in the app menu, next to the user's name/email. | Priority High. (completed by Vangelis)**
+11) ✅ **Add pagination to the home page. | Priority High. (completed by Vangelis)** ✅
+12) ✅ **Implement the ability to search for and display events in the events tab, as well as create sub-areas and ensure they display correctly | Priority High. (completed by Vangelis)** ✅
+13) ✅ **Create an Email Service to provide 2FA codes for various login functions, password changes, and email verification | Priority Medium. (completed by Vangelis & George)** ✅
+14) ✅ **Modify event creation to support Master & SubEvents, where sub-events inherit data from Master events. | Priority High. (completed by Vangelis)** ✅
+15) ✅ **Change venue selection to string matching search to support more venues and improve scalability | Priority High. (completed by Vangelis)** ✅
+16) ✅ **Duplicate possibility in child events. Next to the delete icon | Priority Medium (completed by Vangelis)** ✅
+17) ✅ **Added tooltips to the home page explaining the difference between master events and sub-events | Priority Low (completed by Vangelis)** ✅
+18) ✅ **Implemented pagination for the app’s pages | Priority High (completed by Vangelis)** ✅
+19) ✅ **Add the ability to sort dates in ascending or descending order | Priority Medium (completed by Vangelis)** ✅
+20) ✅ **Adding venue and venue social media URLs in the venue creation form as optional fields | Priority Medium (completed by Vangelis)** ✅
+21) ✅ **Fixing the multi-day mechanism for sub-event creation, as well as adding a custom day name for each created event with the ability to delete them | Priority High (completed by Vangelis)** ✅
+22) ✅ **Fixed bugs regarding the events page where pagination was conflicting with the event search | Priority High (completed by Vangelis)** ✅
+23) ✅ **Correct implementation of the edit layout page so that it saves all updated variables and returns to the correct page | Priority High (completed by Vangelis)** ✅
+24) ✅ **Added the ability to rename sub-events on the creation page both individually and in bulk | Priority High (completed by Vangelis)** ✅
+25) ✅ **When creating multiple sub-events for different days, added the ability to delete unwanted dates before creation | Priority High (completed by Vangelis)** ✅
+
 
 George: (3/26/2026)
 1) ✅ **On the login page or the profile page, allow users to set up 2FA at their discretion. (2FA Button) external link. | Priority: Medium. (completed by George & Baggelhs)** ✅
@@ -37,39 +38,41 @@ George: (3/26/2026)
 9) ✅ **Organize a well-presented Wiki. | Priority High** (step-by-step completed) ✅
 
 
-Άρντι:(31/3/2026)
-1. ✅ **Στη σελίδα των reservations, για κάθε κράτηση να υπάρχει κουμπί που να παραγει ενα ICS αρχειο με τις λεπτομερεις της κρατησης στο (Google) Calendar. | Priority Medium - High** ✅
-2. ✅ **Να γίνει το search bar collapsible (δηλαδή να μπορεί να κρύβεται), ώστε η διεπαφή να είναι πιο καθαρή και οργανωμένη και ο χρήστης να μπορεί να βλέπει περισσότερα προτεινόμενα events. | Priority Medium** ✅
-3. ✅ **Το dropdown με suggestions συμπλήρωσης στο πεδίο «Τίτλος/Χώρα» έχει fixed θέση, το οποίο επηρεάζει αρνητικά την εμπειρία σε κινητό. Κάτι που πρέπει να φτιάξουμε. | Priority Low** ✅
-4. ✅ **Να αφαιρεθεί η δυνατότητα επιλογής ώρας (start time και end time) από τα reservations, καθώς δεν εξυπηρετεί κάποιον ουσιαστικό σκοπό. Η κράτηση αφορά το σύνολο του event, επομένως η επιλογή ώρας ειναι λαθος γιατι μπορεί να μπερδέψει τον χρήστη. | Priority low - medium** ✅
-5) ✅ **Να υπάρχει δυνατότητα αναζήτησης string matching στην επιλογή venue (πχ για την δημιουργία event), και όχι μόνο dropdown box.** ✅
-6) ✅ **Οταν ο χρηστης δεν βαζει εικονα event, να μπαινει by default η εικονα του venue και το timestamp της ημερομινιας πανω της. Η εναλλακτικα η εικονα της κατηγοριας (αφου προσθεθουν εικονες για καθε κατηγορια) που επελεξε.** ✅
-7) ✅ **Nα υπαρχει δυνατοτητα δημιουργιας πολλαπλων layouts για καθε venue.** ✅
-8) Να υπαρχει ενα συνολο απο fixed σχηματα πχ. τετραγωνα στρογγυλα (non bookable units).   Υλοποίηση ιδέας Tool box που βρισκεται α πανω απο το layout panel. (drag&drop)
-9) ✅ **Να υπαρχει δυνατοτητα μαζικης δημιουργιας πολλαπλων bookable units σε ογκο δηλαδη (πχ.20 bookable units). ** ✅
-10) Να μπορει καποιος να βαζει prefix στην βασικη δημιουργια.
-11) ✅ **Edit  bookable units names .** ✅
+Ardi: (3/31/2026)
+1. ✅ **On the reservations page, for each reservation, there should be a button that generates an ICS file with the reservation details for (Google) Calendar. | Priority: Medium - High** ✅
+2. ✅ **Make the search bar collapsible (i.e., hideable) so that the interface is cleaner and more organized, and the user can see more suggested events. | Priority Medium** ✅
+3. ✅ **The dropdown with autocomplete suggestions in the “Title/Country” field has a fixed position, which negatively impacts the mobile experience. This is something we need to fix. | Priority Low** ✅
+4. ✅ **Remove the option to select start and end times from reservations, as it serves no practical purpose. A reservation applies to the entire event, so allowing time selection is misleading and may confuse the user. | Priority low - medium** ✅
+5) ✅ **There should be a string matching search option in the venue selection (e.g., for creating an event), not just a dropdown box.** ✅
+6) ✅ **When the user does not upload an event image, the venue image should be displayed by default with the date timestamp overlaid on it. Alternatively, the image of the category (after images are added for each category) that they selected.** ✅
+7) ✅ **There should be the ability to create multiple layouts for each venue.** ✅
+8) There should be a set of fixed shapes, e.g., squares and circles (non-bookable units).   Implementation of the Toolbox concept located above the layout panel. (drag & drop)
+9) ✅ **Ability to bulk-create multiple bookable units at once (e.g., 20 bookable units).** ✅
+10) Ability to add a prefix during initial creation.
+11) ✅ **Edit bookable unit names.** ✅
 
-Ηλίας: (30/3/2026)
-1) ✅ **Στην σελίδα του "Forgot your password" προσθήκη κουμπιού "Resend email" που δίνει την δυνατότητα στον χρήστη να του σταλεί και άλλο email σε περίπτωση που δεν σταλεί το αρχικό. | Priority High (completed)** ✅
-2) ✅ **Email nofitication για την επιβεβαίωση της κράτησης του χρήστη με όλα τα απαραίτητα στοιχεία. | Priority High (completed Ηλίας)**
-3) ✅ **Πρόσθεση πεδίου που θα παίρνει boolean τιμή (true/false) όπου ενημερώνεται από τον χρήστη για το αν παρακολούθησε ή όχι το event.  | Priority Medium (completed Ηλίας)**
-4) ✅ **Στην σελίδα "Reservations" στο profile του χρήστη προσθήκη κουμπιού "Rate you experience" όπου θα δίνει δυνατότητα στον χρήστη να κάνει αξιολόγηση το Event εφόσον έχει λήξει και το παρακολούθησε ο χρήστης (έλεγχος της boolean τιμής που δείχνει αν παρακολούθησε ο χρήστης το ev ent ή όχι). | Priority Medium (completed Ηλίας)**
-5) ✅ **Στην σελίδα του "Login", μπορεί να προστεθεί ένα κουμπί "Show password" που θα δίνει την δυνατότητα στον χρήστη να δει τι έχει πληκτρολογήσει. | Priority Low (completed Ηλίας)**
-6) ✅ **Reset password και Reset Parssword Confirmation window page UI (completed Ηλίας)** ✅
-7) ✅ **2FA Verification UI (reset password) (completed Ηλίας)** ✅
-8) ✅ **Admin Panel UI recreate (Manage Users,Cities) (completed Ηλίας)** ✅
-9) ✅ **Οπου υπαρχει η λεξη sub-area γινεται αυστηρα layout. (completed Ηλίας)** ✅ 
-10)✅ **Nα υπαρχει δυνατοτητα δημιουργιας layout με dublicate.(copy-paste)** ✅
-11)✅ **By default layout panel να ειναι full width. (completed Ηλίας)** ✅
-12)✅ **Update UI in  edit venue mode  (categories - event type editing) load selected event types and url edits** ✅
 
-Έλενα: (31/3/2026)
-1. Κάτω από το κάθε event να φαίνεται πόσοι χρήστες ενδιαφέρονται (δηλαδή ποσοι εχουν κλεισει ηδη). Ίσως λειτουργήσει θετικά το να ξέρει ο χρήστης ότι ένα event είναι δημοφιλές | Priority: Low  
-2. Emphasize number of seats. ( Big Number)
-3. Copy Paste search for venues. (filter)
-4. ✅ Επιλογή show on map για την τοποθεσια. | Priority: Medium  
-5. Δυνατότητα προσωρινής αποθήκευσης των events που ενδιαφέρουν τον χρηστη χωρις να γίνεται κρατηση, σαν "καλάθι" στις ηλεκτρονικες αγορες | Priority: High
+Ilias: (3/30/2026)
+1) ✅ **On the "Forgot your password" page, add a "Resend email" button that allows the user to have another email sent to them in case the initial one was not sent. | Priority High (completed)** ✅
+2) ✅ **Email notification confirming the user’s reservation with all necessary details. | Priority High (completed by Elias)**
+3) ✅ **Add a field that accepts a boolean value (true/false) where the user indicates whether or not they attended the event.  | Priority Medium (completed by Ilias)**
+4) ✅ **On the "Reservations" page in the user's profile, add a "Rate your experience" button that allows the user to rate the event once it has ended and the user has attended it (check the boolean value indicating whether the user attended the event or not). | Priority Medium (completed by Ilias)**
+5) ✅ **On the "Login" page, a "Show password" button can be added that will allow the user to see what they have typed. | Priority Low (completed by Ilias)**
+6) ✅ **Reset password and Reset Password Confirmation window UI (completed by Ilias)** ✅
+7) ✅ **2FA Verification UI (reset password) (completed by Ilias)** ✅
+8) ✅ **Admin Panel UI redesign (Manage Users, Cities) (completed by Ilias)** ✅
+9) ✅ **Wherever the word "sub-area" appears, a strict layout must be applied. (completed by Ilias)** ✅ 
+10)✅ **Allow creation of layouts via duplicate. (copy-paste)** ✅
+11)✅ **By default, the layout panel should be full width. (completed by Ilias)** ✅
+12)✅ **Update UI in  edit venue mode  (categories - event type editing) to load selected event types and URL edits** ✅
+
+
+Elena: (3/31/2026)
+1. Show how many users are interested in each event (i.e., how many have already signed up). It might be helpful for users to know that an event is popular | Priority: Low  
+2. Emphasize the number of seats. (Large number)
+3. Copy-paste search for venues. (filter)
+4. ✅ Option to show location on map. | Priority: Medium  
+5. Ability to temporarily save events of interest to the user without making a reservation, like a "shopping cart" in online stores | Priority: High
 
 
 Xristos: (4/5/2026)
