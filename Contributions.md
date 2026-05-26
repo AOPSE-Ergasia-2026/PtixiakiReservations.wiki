@@ -1,7 +1,13 @@
-## 📊 Μητρώο Συνεισφοράς & Ανθρωποωρών
+## 📊 Μητρώο Συνεισφοράς & Διαχείρισης Ανθρωποωρών (Effort Log)
 
-| Μέλος (GitHub @username) | Ρόλος / Τομέας | Συνολικός Χρόνος (Hours) | Κύρια Συνεισφορά |
+| Μέλος Ομάδας | Ρόλος / Αντικείμενο | Συνολικός Χρόνος (Hours) | Κύρια Συνεισφορά / Task |
 | :--- | :--- | :---: | :--- |
-| [@github_user1](https://github.com/...) | Lead Documentation | **14.5 h** | Δομή Wiki, Συγγραφή API Docs |
-| [@github_user2](https://github.com/...) | Technical Reviewer | **8.0 h** | Έλεγχος κώδικα, Διορθώσεις |
-| [@github_user3](https://github.com/...) | Content Creator | **11.0 h** | Οδηγοί Εγκατάστασης |
+| **ΤΣΑΜΟΓΛΟΥ ΓΕΩΡΓΙΟΣ** <br> _(georgetsam147@gmail.com)_ | Project Manager / Developer | **0.0 h** | _Εκκρεμεί περιγραφή task_ |
+| **ΣΤΡΙΝΓΚΑ ΑΡΝΤΙ** <br> _(ardistringa2@gmail.com)_ | System Operator / Developer | **0.0 h** | _Εκκρεμεί περιγραφή task_ |
+| **ΚΑΠΑΓΕΩΡΟΓΛΟΥ ΧΡΗΣΤΟΣ** <br> _(xristoskapageoroglou@gmail.com)_ | System Operator / Backend / Data | **0.0 h** | _Εκκρεμεί περιγραφή task_ |
+| **ΑΪΔΟΝΙΔΗΣ ΕΥΑΓΓΕΛΟΣ** <br> _(evangelos7328@gmail.com)_ | Data / Developer | **0.0 h** | _Εκκρεμεί περιγραφή task_ |
+| **ΣΑΡΗΓΙΑΝΝΙΔΗΣ ΗΛΙΑΣ** <br> _(elias.sarigiannidis@gmail.com)_ | Developer | **0.0 h** | _Εκκρεμεί περιγραφή task_ |
+| **ΜΑΝΔΑΛΤΣΗ ΕΛΕΝΗ** <br> _(emandaltsi@gmail.com)_ | UX Designer | **0.0 h** | _Εκκρεμεί περιγραφή task_ |
+
+---
+* **Σημείωση για την ομάδα:** Παρακαλείστε να ενημερώνετε τη στήλη «Συνολικός Χρόνος» και «Κύρια Συνεισφορά» μετά από κάθε σημαντικό ορόσημο (Milestone) ή εβδομαδιαία αναφορά.*|
