@@ -36,8 +36,8 @@
 7) ✅ **ER Diagram Generation & Update | (completed)** ✅
 8) ✅ **Create dummy email for SMTP client (2FA - email verification) | Priority High (fully functional, completed by George)** ✅ 
 9) ✅ **Updated Edit-Profile page, it now matches our application colors.| Priority low ( completed George)** ✅
-9) ✅ **Continuously update GitHub so we’re all on the same page. (completed by George)** ✅ 
-10)✅ **Organize a well-presented Wiki and make sure everyone is on the same level-Help the team communicate better every day . | Priority High (step-by-step completed)** ✅
+10) ✅ **Continuously update GitHub so we’re all on the same page. (completed by George)** ✅ 
+11)✅ **Organize a well-presented Wiki and make sure everyone is on the same level-Help the team communicate better every day . | Priority High (step-by-step completed)** ✅
 
 
 ### Ardi: (3/31/2026)
