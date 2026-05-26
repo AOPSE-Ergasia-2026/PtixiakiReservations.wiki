@@ -28,14 +28,15 @@
 
 ### George: (3/26/2026)
 1) ✅ **On the login page or the profile page, allow users to set up 2FA at their discretion. (2FA Button) external link. | Priority: Medium. (completed by George & Baggelhs)** ✅
-2) ✅ **Fixed some issues regarding Sub-Area Term (changed to Layout when found) | Priority High** ✅
-3) ✅ **Ability to view the history of expired events. The user should be able to browse older events as well. | Priority High (completed by George)** ✅
-4) ✅ **Add the various roles in the top-right corner, along with a hover tooltip showing the user’s current role. | Priority High (completed by Baggelhs)** ✅
-5) ✅ **Email Verification (Ability to verify your email for 2FA) | (completed by George & Baggelhs)** ✅
-6) ✅ **ER Diagram Generation & Update | (completed)** ✅
-7) ✅ **Create dummy email for SMTP client (2FA - email verification) | Priority High (fully functional, completed by George)** ✅ 
-8) ✅ **Continuously update GitHub so we’re all on the same page. (completed by George)** ✅ 
-9) ✅ **Organize a well-presented Wiki and make sure everyone is on the same level-Help the team communicate better every day . | Priority High (step-by-step completed)** ✅
+2) ✅ **Fixed the pop-up window on both 2FA and Email verfication**✅
+3) ✅ **Fixed some issues regarding Sub-Area Term (changed to Layout when found) | Priority High** ✅
+4) ✅ **Ability to view the history of expired events. The user should be able to browse older events as well. | Priority High (completed by George)** ✅
+5) ✅ **Add the various roles in the top-right corner, along with a hover tooltip showing the user’s current role. | Priority High (completed by Baggelhs)** ✅
+6) ✅ **Email Verification (Ability to verify your email for 2FA) | (completed by George & Baggelhs)** ✅
+7) ✅ **ER Diagram Generation & Update | (completed)** ✅
+8) ✅ **Create dummy email for SMTP client (2FA - email verification) | Priority High (fully functional, completed by George)** ✅ 
+9) ✅ **Continuously update GitHub so we’re all on the same page. (completed by George)** ✅ 
+10) ✅ **Organize a well-presented Wiki and make sure everyone is on the same level-Help the team communicate better every day . | Priority High (step-by-step completed)** ✅
 
 
 ### Ardi: (3/31/2026)
