@@ -35,7 +35,7 @@
 6) ✅ **Email Verification (Ability to verify your email for 2FA) | (completed by George & Baggelhs)** ✅
 7) ✅ **ER Diagram Generation & Update | (completed)** ✅
 8) ✅ **Create dummy email for SMTP client (2FA - email verification) | Priority High (fully functional, completed by George)** ✅ 
-9) ✅ **Updated Edit-Profile page, it now matches our application colors.| Priority low ( completed George)** ✅
+9) ✅ **Updated Edit-Profile page, it now matches our application colors.| Priority low ( completed by George)** ✅
 10) ✅ **Continuously update GitHub so we’re all on the same page. (completed by George)** ✅ 
 11) ✅ **Organize a well-presented Wiki and make sure everyone is on the same level-Help the team communicate better every day . | Priority High (step-by-step completed)** ✅
 
@@ -64,9 +64,9 @@
 7) ✅ **2FA Verification UI (reset password) (completed by Ilias)** ✅
 8) ✅ **Admin Panel UI redesign (Manage Users, Cities) (completed by Ilias)** ✅
 9) ✅ **Wherever the word "sub-area" appears, a strict layout must be applied. (completed by Ilias)** ✅ 
-10)✅ **Allow creation of layouts via duplicate. (copy-paste)** ✅
-11)✅ **By default, the layout panel should be full width. (completed by Ilias)** ✅
-12)✅ **Update UI in  edit venue mode  (categories - event type editing) to load selected event types and URL edits** ✅
+10) ✅ **Allow creation of layouts via duplicate. (copy-paste)** ✅
+11) ✅ **By default, the layout panel should be full width. (completed by Ilias)** ✅
+12) ✅ **Update UI in  edit venue mode  (categories - event type editing) to load selected event types and URL edits** ✅
 
 
 ### Elena: (3/31/2026)
