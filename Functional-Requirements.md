@@ -1,4 +1,4 @@
-Vangelis: (3/26/2026)
+### Vangelis: (3/26/2026)
 1) ✅ **On each event page, there should be an external link or a banner image for the event | Priority: Medium. (completed by Vangelis)** ✅
 2) ✅ **In the Login window, remove the "Resend email confirmation" link and add a separate 2FA window after the initial login. | Priority: Medium. (completed by Vangelis & George)** ✅
 3) ✅ **When completing the forgot password process, there should be a link that returns the user to the Login window (or a process where you change the password with a button to resend the email). | Priority: Low (completed by Vangelis & Ilias)** ✅
@@ -26,7 +26,7 @@ Vangelis: (3/26/2026)
 25) ✅ **When creating multiple sub-events for different days, added the ability to delete unwanted dates before creation | Priority High (completed by Vangelis)** ✅
 
 
-George: (3/26/2026)
+### George: (3/26/2026)
 1) ✅ **On the login page or the profile page, allow users to set up 2FA at their discretion. (2FA Button) external link. | Priority: Medium. (completed by George & Baggelhs)** ✅
 2) ✅ ** Fixed some issues regarding Sub-Area Term (changed to Layout when found) | Priority High** ✅
 3) ✅ **Ability to view the history of expired events. The user should be able to browse older events as well. | Priority High (completed by George)** ✅
@@ -38,7 +38,7 @@ George: (3/26/2026)
 9) ✅ **Organize a well-presented Wiki. | Priority High** (step-by-step completed) ✅
 
 
-Ardi: (3/31/2026)
+### Ardi: (3/31/2026)
 1. ✅ **On the reservations page, for each reservation, there should be a button that generates an ICS file with the reservation details for (Google) Calendar. | Priority: Medium - High** ✅
 2. ✅ **Make the search bar collapsible (i.e., hideable) so that the interface is cleaner and more organized, and the user can see more suggested events. | Priority Medium** ✅
 3. ✅ **The dropdown with autocomplete suggestions in the “Title/Country” field has a fixed position, which negatively impacts the mobile experience. This is something we need to fix. | Priority Low** ✅
@@ -52,7 +52,7 @@ Ardi: (3/31/2026)
 11) ✅ **Edit bookable unit names.** ✅
 
 
-Ilias: (3/30/2026)
+### Ilias: (3/30/2026)
 1) ✅ **On the "Forgot your password" page, add a "Resend email" button that allows the user to have another email sent to them in case the initial one was not sent. | Priority High (completed)** ✅
 2) ✅ **Email notification confirming the user’s reservation with all necessary details. | Priority High (completed by Elias)**
 3) ✅ **Add a field that accepts a boolean value (true/false) where the user indicates whether or not they attended the event.  | Priority Medium (completed by Ilias)**
@@ -67,7 +67,7 @@ Ilias: (3/30/2026)
 12)✅ **Update UI in  edit venue mode  (categories - event type editing) to load selected event types and URL edits** ✅
 
 
-Elena: (3/31/2026)
+### Elena: (3/31/2026)
 1. Show how many users are interested in each event (i.e., how many have already signed up). It might be helpful for users to know that an event is popular | Priority: Low  
 2. Emphasize the number of seats. (Large number)
 3. Copy-paste search for venues. (filter)
@@ -75,7 +75,7 @@ Elena: (3/31/2026)
 5. Ability to temporarily save events of interest to the user without making a reservation, like a "shopping cart" in online stores | Priority: High
 
 
-Xristos: (4/5/2026)
+### Xristos: (4/5/2026)
 1. ✅ **Deploy the application on a VM so that everyone can access it through the project. The main program will run on the VM.| Priority: High** ✅
 2. ✅ **Install the program and ensure it is operational for every project participant.| Priority: High** ✅
 3. ✅ **Create documentation on how the VM was set up and how to install the application locally.| Priority: Medium** ✅
