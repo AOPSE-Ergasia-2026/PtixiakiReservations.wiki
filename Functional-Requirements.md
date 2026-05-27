@@ -24,6 +24,7 @@
 23) ✅ **Correct implementation of the edit layout page so that it saves all updated variables and returns to the correct page | Priority High (completed by Vangelis)** ✅
 24) ✅ **Added the ability to rename sub-events on the creation page both individually and in bulk | Priority High (completed by Vangelis)** ✅
 25) ✅ **When creating multiple sub-events for different days, added the ability to delete unwanted dates before creation | Priority High (completed by Vangelis)** ✅
+26) ✅ **Create a new main page with different information, widgets and sections for recommended events to get the users attention and improve new users experience | Priority High (completed by Vangelis)** ✅
 
 
 ### George: (3/26/2026)
