@@ -60,6 +60,9 @@ _Master–Child Events_
 * Emphasize seat number in layouts.
 * Editable dates in Event-Creation.
 
+### 27/5/26
+* Final Presentation of the Project
+
 
 
 
